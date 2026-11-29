@@ -1,19 +1,19 @@
 {
   "chiffre": 1,
-  "nom": "1.04",
+  "nom": "1.05",
   "notes": [
-    "Nouveaux b\u00e2timents : tous pos\u00e9s d'affil\u00e9e (\u2713 encha\u00een\u00e9s), seulement si le co\u00fbt n'est pas rouge, jamais de b\u00e2timent laiss\u00e9 \u00e0 l'\u00e9cran",
-    "HDV : le bot trouve sa ligne dans toute la liste, pose d'abord les b\u00e2timents requis et finance les r\u00e9serves quand il n'est pas payable",
-    "Obstacles : village vid\u00e9 puis remis, coffre de gemmes et sapins supprim\u00e9s, remparts jamais touch\u00e9s, tour de 2 min \u00e0 25 s",
-    "R\u00e9serves : \u00ab pleine \u00bb confirm\u00e9e par le chiffre et le Max (plus de repos \u00e0 tort) ; r\u00e9servoirs d'abord si la capacit\u00e9 manque",
-    "Aucun arr\u00eat sur erreur : nouvel essai automatique ; \u00ab Connexion perdue \u00bb : le bot touche R\u00c9ESSAYER",
-    "Cabane d'ouvrier en gemmes m\u00eame sans ouvrier libre ; village principal avant la base des ouvriers",
-    "Plus rapide : d\u00e9zoom une seule fois, pauses courtes r\u00e9duites de 40 %, liste remont\u00e9e 4 fois plus vite"
+    "Nouveau mode \u00ab Lier e-mail\u30106/11\u3011 \u00bb : le bot lie chaque compte enregistr\u00e9 \u00e0 une adresse e-mail neuve (une \u00e0 la fois), sans rien saisir",
+    "Bo\u00eete e-mail cr\u00e9\u00e9e par le bot (mail.tm) : adresse + mot de passe g\u00e9n\u00e9r\u00e9s, code Supercell lu et tap\u00e9 tout seul",
+    "Option \u00ab E-mail \u00bb : liste \u00ab Pseudo : adresse / mot de passe \u00bb, boutons Voir les codes, Copier et Partager ; fichier T\u00e9l\u00e9chargements/CocBot-adresses.txt",
+    "Cr\u00e9er des comptes : \u00ab Connexion perdue \u00bb en plein tutoriel ne l'arr\u00eate plus (R\u00c9ESSAYER touch\u00e9, reprise \u00e0 l'\u00e9cran reconnu)",
+    "T\u00e9l\u00e9phones VMOS (Android 13) : saisie du texte par petits morceaux et clavier virtuel referm\u00e9 avant \u00ab Envoyer \u00bb",
+    "Comptes avec clan : l'onglet Param\u00e8tres du profil est trouv\u00e9 m\u00eame quand il change de place",
+    "\u00ab Par cpte \u00bb : r\u00e9glages propres \u00e0 chaque compte (b\u00e2timents, labo, familiers, ouvriers, obstacles)"
   ],
-  "version_apk": 29929533,
+  "version_apk": 29933116,
   "apk": "CocBot.maj",
-  "apk_sha256": "6c1ac9d6c86595320d940d20a70f31442983a28ed92c28b92f28182811398cf4",
-  "version_donnees": 202611271039,
+  "apk_sha256": "01fc801776bea162d3dc23d29c177258bda832b19cf632e43547a4b52b4c0cf3",
+  "version_donnees": 202611292224,
   "donnees": "donnees.maj",
-  "donnees_sha256": "a0cea8caafd42bfcd8dc8a0a32cad29301b521dccda2d33be6e1f4bb0b632873"
+  "donnees_sha256": "48d0ca31d0c5e0d313ad2e71400d9ca730364686421f4c4048f59648cf30dc79"
 }
