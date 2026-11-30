@@ -1,16 +1,22 @@
 {
   "chiffre": 1,
-  "nom": "1.15",
+  "nom": "1.16",
   "notes": [
-    "Pause (r\u00e9serves pleines, session) : le t\u00e9l\u00e9phone revient \u00e0 son \u00e9cran d'accueil au lieu du menu du bot",
-    "H\u00f4tel de ville d\u00e9j\u00e0 en am\u00e9lioration (ou lanc\u00e9 \u00e0 l'instant) : plus de \u00ab HDV pas payable \u00bb, les autres b\u00e2timents continuent ; la priorit\u00e9 HDV ne joue que si \u00ab H\u00f4tel de ville seulement jusqu'au niveau \u00bb est coch\u00e9e",
-    "Filtre \u00ab Nouv. \u00bb de la liste des b\u00e2timents : rev\u00e9rifi\u00e9 avant d'\u00eatre bascul\u00e9 (un filtre d\u00e9j\u00e0 actif n'est plus retir\u00e9 par erreur)",
-    "Plus aucun texte chinois dans l'appli (r\u00e9glages, bulles d'aide, journal, noms des modes)"
+    "Comptes en pause : leur liste (\u23f8 En pause, ID et temps restant) s'affiche seulement pendant un changement de compte ou quand tous sont en pause, jamais devant le jeu",
+    "Pause \u00ab compte plein \u00bb : dur\u00e9e = \u00ab Rien \u00e0 faire : repos \u00bb (30 min par d\u00e9faut) ; si tous les comptes sont en pause, le jeu se ferme",
+    "Fen\u00eatre \u00ab Ouvriers tous occup\u00e9s \u00bb ferm\u00e9e sans toucher aux gemmes ; le nombre d'ouvriers libres est v\u00e9rifi\u00e9 dans la liste avant chaque am\u00e9lioration",
+    "Arm\u00e9e : plus de touchers quand l'arm\u00e9e est pleine (compteur relu tous les 8 touchers, compteur mal lu ignor\u00e9)",
+    "Option \u00ab Att. renf. \u00bb : attente du ch\u00e2teau limit\u00e9e \u00e0 10 min par compte, et seulement d\u00e8s l'HDV 3",
+    "Labo : ouvert d'apr\u00e8s le compteur lu \u00e0 l'\u00e9cran, plus d'apr\u00e8s le niveau de la fiche du compte",
+    "Bouton \u00ab Nouv. \u00bb gris\u00e9 (plus aucun nouveau b\u00e2timent) : phase saut\u00e9e tout de suite",
+    "Fiche du compte : le niveau d'HDV n'est plus invent\u00e9 quand il est inconnu (le compte suivant ne reprenait plus l'HDV 18 du pr\u00e9c\u00e9dent)",
+    "Un shell root fig\u00e9 est coup\u00e9 apr\u00e8s 90 s au lieu de bloquer le bot",
+    "\u00c9cran principal : \u00ab 2 attaques par passage \u00bb"
   ],
-  "version_apk": 29934425,
+  "version_apk": 29934546,
   "apk": "CocBot.maj",
-  "apk_sha256": "c1ea9d7734e1b50c1c2a162c5322b2fe57c6f82f4236982d1b0c057b4b296149",
-  "version_donnees": 202611302006,
+  "apk_sha256": "5affbb0f902755844de53c1276e0194e348bc894e55df4529ff045e8e948ec36",
+  "version_donnees": 202611302207,
   "donnees": "donnees.maj",
-  "donnees_sha256": "ca4afc08050ab4639862437f55e2b1864214366ad1a1664e5a5a9edf48a4747c"
+  "donnees_sha256": "b93a5bc67e4c9c5a340d5368e85fc8a5dc5b4a3ece8c4f538c569a48a7499972"
 }
