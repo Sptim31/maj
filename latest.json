@@ -1,7 +1,9 @@
 {
   "chiffre": 1,
-  "nom": "1.07",
+  "nom": "1.08",
   "notes": [
+    "Ouvriers libres : le compteur est lu \u00e0 la bonne place, avec ou sans laboratoire (plus d'am\u00e9liorations lanc\u00e9es quand tous les ouvriers sont occup\u00e9s)",
+    "R\u00e9serve temporaire (casse-cro\u00fbte magique\u2026) : chaque carte n'est touch\u00e9e qu'une fois (plus de r\u00e9p\u00e9titions)",
     "Remparts : le rempart de d\u00e9part est saisi au bon endroit (plus de canon s\u00e9lectionn\u00e9 par erreur) et pos\u00e9 dans un coin d\u00e9gag\u00e9, puis la rang\u00e9e se prolonge",
     "Un ouvrier n'est plus gard\u00e9 pour les murs quand aucun rempart n'est abordable (les b\u00e2timents se construisent de nouveau)",
     "Labo, dons et renforts : jamais ouverts avant l'h\u00f4tel de ville 3 ; labo absent : pas de nouvel essai pendant 20 min",
@@ -16,10 +18,10 @@
     "Comptes avec clan : l'onglet Param\u00e8tres du profil est trouv\u00e9 m\u00eame quand il change de place",
     "\u00ab Par cpte \u00bb : r\u00e9glages propres \u00e0 chaque compte (b\u00e2timents, labo, familiers, ouvriers, obstacles)"
   ],
-  "version_apk": 29933719,
+  "version_apk": 29934096,
   "apk": "CocBot.maj",
-  "apk_sha256": "1ed8cc3ec7fd59eecaefa6b7432f800e18f8fa0447e85a37210813741dad7f04",
-  "version_donnees": 202611300820,
+  "apk_sha256": "bc0f0ce265cc20565bad7e8d80a3e13053edb529d3e3b9ad92d08feff4e6eb1a",
+  "version_donnees": 202611301437,
   "donnees": "donnees.maj",
-  "donnees_sha256": "65512d0ea6f8250affc0def7511b533c7c5cccdbec610fd1c40121ff236062b9"
+  "donnees_sha256": "57cdd319dff3f750127ed4cac5bdecfaa947f151358d1bcdd55a96371096329a"
 }
