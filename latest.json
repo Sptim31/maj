@@ -1,7 +1,11 @@
 {
   "chiffre": 1,
-  "nom": "1.10",
+  "nom": "1.11",
   "notes": [
+    "Remparts : pos\u00e9s \u00e0 la suite (rang\u00e9e) depuis un coin d\u00e9gag\u00e9 ; le bot d\u00e9zoome apr\u00e8s chaque pose, contourne les obstacles (tout droit, sinon \u00e0 droite ou \u00e0 gauche)",
+    "B\u00e2timents neufs : le filtre \u00ab Nouv. \u00bb est rev\u00e9rifi\u00e9 avant de le sauter (l'usine de sorts est pos\u00e9e avant les am\u00e9liorations) ; ils vont pr\u00e8s de la base, les coins restent aux remparts",
+    "Bulle du bot : sa position est toujours born\u00e9e \u00e0 l'\u00e9cran (elle ne dispara\u00eet plus au-dessus)",
+    "Cr\u00e9ation de compte : pauses avant la saisie du nom ; la liste des comptes prend le nom saisi par le bot",
     "Comptes : \u00e0 chaque changement de compte, le bot note le pseudo, le # (tag) et le HDV dans T\u00e9l\u00e9chargements/CocBot-comptes.txt (PC : comptes_info.bat)",
     "Remparts : toujours pos\u00e9s en rang\u00e9e (une ancienne config pouvait forcer le mur par mur) ; plus d'emplacements de d\u00e9part essay\u00e9s",
     "Fen\u00eatres du jeu refus\u00e9es toute seules : \u00ab Sondage \u00bb (Non, merci) et \u00ab R\u00e9sultats du week-end de raids \u00bb (ferm\u00e9e)",
@@ -21,10 +25,10 @@
     "Comptes avec clan : l'onglet Param\u00e8tres du profil est trouv\u00e9 m\u00eame quand il change de place",
     "\u00ab Par cpte \u00bb : r\u00e9glages propres \u00e0 chaque compte (b\u00e2timents, labo, familiers, ouvriers, obstacles)"
   ],
-  "version_apk": 29934149,
+  "version_apk": 29934211,
   "apk": "CocBot.maj",
-  "apk_sha256": "6f4cd87a51bbbdc15057439ed6d7981498850a1ed4297b2662d3f0891a5e3593",
-  "version_donnees": 202611301530,
+  "apk_sha256": "0d6d6c66b10d3140d54ed588d1c750bac69b387e37443831d7ce4c5c06effc38",
+  "version_donnees": 202611301631,
   "donnees": "donnees.maj",
-  "donnees_sha256": "9ee06825c448f498524e0c1fe37f107efdc89d603212c45310c3e61ab44652b3"
+  "donnees_sha256": "3955bf1fab46042b5095031df3ec03692b2f86c99a7aa4a57797769427c42033"
 }
