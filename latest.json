@@ -1,13 +1,14 @@
 {
   "chiffre": 1,
-  "nom": "1.13",
+  "nom": "1.14",
   "notes": [
-    "Si d\u00e9connect\u00e9 (\u9876\u53f7) : quand un autre appareil ouvre le compte (\u00ab Connexion perdue \u00bb), le bot ne touche pas \u00e0 \u00ab Recharger \u00bb, passe au compte suivant et ne reprend pas ce compte avant 1 min"
+    "R\u00e9serves : un \u00e9lixir noir illisible (HDV 7 et plus) est compt\u00e9 \u00ab pas plein \u00bb : le compte n'est plus mis en pause \u00e0 tort quand l'or et l'\u00e9lixir sont pleins",
+    "Minuteur de pause (\u23f8 29:41) : sur sa propre ligne, au-dessus de \u00ab v\u2026 \u00b7 ID n \u00bb, visible seulement pendant une pause ou une d\u00e9connexion"
   ],
-  "version_apk": 29934257,
+  "version_apk": 29934281,
   "apk": "CocBot.maj",
-  "apk_sha256": "35a4b5c4b6c88ba613aba059c47defcd4d8de2a8ccabde8194199733566fdcc5",
-  "version_donnees": 202611301718,
+  "apk_sha256": "b4b0f9b61ee7357efc1fdb4eef0e84413c95c1a67f973975d3dcac640ef17a68",
+  "version_donnees": 202611301742,
   "donnees": "donnees.maj",
-  "donnees_sha256": "c15fa3d79ed8df89708d7124003c1670ed3ed78036743210409b4a8205885aaa"
+  "donnees_sha256": "a5481596e0d759d2e88616a1a0b3ef1712d0d9d5f073147204748385b7f5c326"
 }
