@@ -1,15 +1,13 @@
 {
   "chiffre": 1,
-  "nom": "1.12",
+  "nom": "1.13",
   "notes": [
-    "Comptes : le HDV de la fiche suit chaque mont\u00e9e d'h\u00f4tel de ville (la liste T\u00e9l\u00e9chargements/CocBot-comptes.txt reste \u00e0 jour)",
-    "Fen\u00eatres du jeu \u00e0 la connexion (Notifications, Sondage, raids) : ferm\u00e9es juste apr\u00e8s chaque changement de compte, avant les t\u00e2ches",
-    "Arm\u00e9e : compteur illisible (\u00e9cran du coffre\u2026) => retour au village puis nouvel essai complet"
+    "Si d\u00e9connect\u00e9 (\u9876\u53f7) : quand un autre appareil ouvre le compte (\u00ab Connexion perdue \u00bb), le bot ne touche pas \u00e0 \u00ab Recharger \u00bb, passe au compte suivant et ne reprend pas ce compte avant 1 min"
   ],
-  "version_apk": 29934234,
+  "version_apk": 29934257,
   "apk": "CocBot.maj",
-  "apk_sha256": "17733b31db6e6e79aa30ffd1e9054f76769ead8c43fdb8a7a0c7fd2392c80a2c",
-  "version_donnees": 202611301655,
+  "apk_sha256": "35a4b5c4b6c88ba613aba059c47defcd4d8de2a8ccabde8194199733566fdcc5",
+  "version_donnees": 202611301718,
   "donnees": "donnees.maj",
-  "donnees_sha256": "dd76a527db41248fa8223ebc331f7bb864ead928d03953a82ca2cd10c87704d0"
+  "donnees_sha256": "c15fa3d79ed8df89708d7124003c1670ed3ed78036743210409b4a8205885aaa"
 }
