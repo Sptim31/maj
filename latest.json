@@ -1,7 +1,9 @@
 {
   "chiffre": 1,
-  "nom": "1.08",
+  "nom": "1.09",
   "notes": [
+    "Remparts : toujours pos\u00e9s en rang\u00e9e (une ancienne config pouvait forcer le mur par mur) ; plus d'emplacements de d\u00e9part essay\u00e9s",
+    "Fen\u00eatres du jeu refus\u00e9es toute seules : \u00ab Sondage \u00bb (Non, merci) et \u00ab R\u00e9sultats du week-end de raids \u00bb (ferm\u00e9e)",
     "Ouvriers libres : le compteur est lu \u00e0 la bonne place, avec ou sans laboratoire (plus d'am\u00e9liorations lanc\u00e9es quand tous les ouvriers sont occup\u00e9s)",
     "R\u00e9serve temporaire (casse-cro\u00fbte magique\u2026) : chaque carte n'est touch\u00e9e qu'une fois (plus de r\u00e9p\u00e9titions)",
     "Remparts : le rempart de d\u00e9part est saisi au bon endroit (plus de canon s\u00e9lectionn\u00e9 par erreur) et pos\u00e9 dans un coin d\u00e9gag\u00e9, puis la rang\u00e9e se prolonge",
@@ -18,10 +20,10 @@
     "Comptes avec clan : l'onglet Param\u00e8tres du profil est trouv\u00e9 m\u00eame quand il change de place",
     "\u00ab Par cpte \u00bb : r\u00e9glages propres \u00e0 chaque compte (b\u00e2timents, labo, familiers, ouvriers, obstacles)"
   ],
-  "version_apk": 29934096,
+  "version_apk": 29934120,
   "apk": "CocBot.maj",
-  "apk_sha256": "bc0f0ce265cc20565bad7e8d80a3e13053edb529d3e3b9ad92d08feff4e6eb1a",
-  "version_donnees": 202611301437,
+  "apk_sha256": "8377d18fe52ea7a125871d3e9d781cc8a6eb23edce0f2a06ba8e766d2e31d9ac",
+  "version_donnees": 202611301500,
   "donnees": "donnees.maj",
-  "donnees_sha256": "57cdd319dff3f750127ed4cac5bdecfaa947f151358d1bcdd55a96371096329a"
+  "donnees_sha256": "bcc63a2eb8a9b1eb50b51f14d66a402f73d77fdfa10c8e0d481e5b3067dd49bb"
 }
