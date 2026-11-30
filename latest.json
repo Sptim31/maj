@@ -1,34 +1,15 @@
 {
   "chiffre": 1,
-  "nom": "1.11",
+  "nom": "1.12",
   "notes": [
-    "Remparts : pos\u00e9s \u00e0 la suite (rang\u00e9e) depuis un coin d\u00e9gag\u00e9 ; le bot d\u00e9zoome apr\u00e8s chaque pose, contourne les obstacles (tout droit, sinon \u00e0 droite ou \u00e0 gauche)",
-    "B\u00e2timents neufs : le filtre \u00ab Nouv. \u00bb est rev\u00e9rifi\u00e9 avant de le sauter (l'usine de sorts est pos\u00e9e avant les am\u00e9liorations) ; ils vont pr\u00e8s de la base, les coins restent aux remparts",
-    "Bulle du bot : sa position est toujours born\u00e9e \u00e0 l'\u00e9cran (elle ne dispara\u00eet plus au-dessus)",
-    "Cr\u00e9ation de compte : pauses avant la saisie du nom ; la liste des comptes prend le nom saisi par le bot",
-    "Comptes : \u00e0 chaque changement de compte, le bot note le pseudo, le # (tag) et le HDV dans T\u00e9l\u00e9chargements/CocBot-comptes.txt (PC : comptes_info.bat)",
-    "Remparts : toujours pos\u00e9s en rang\u00e9e (une ancienne config pouvait forcer le mur par mur) ; plus d'emplacements de d\u00e9part essay\u00e9s",
-    "Fen\u00eatres du jeu refus\u00e9es toute seules : \u00ab Sondage \u00bb (Non, merci) et \u00ab R\u00e9sultats du week-end de raids \u00bb (ferm\u00e9e)",
-    "Ouvriers libres : le compteur est lu \u00e0 la bonne place, avec ou sans laboratoire (plus d'am\u00e9liorations lanc\u00e9es quand tous les ouvriers sont occup\u00e9s)",
-    "R\u00e9serve temporaire (casse-cro\u00fbte magique\u2026) : chaque carte n'est touch\u00e9e qu'une fois (plus de r\u00e9p\u00e9titions)",
-    "Remparts : le rempart de d\u00e9part est saisi au bon endroit (plus de canon s\u00e9lectionn\u00e9 par erreur) et pos\u00e9 dans un coin d\u00e9gag\u00e9, puis la rang\u00e9e se prolonge",
-    "Un ouvrier n'est plus gard\u00e9 pour les murs quand aucun rempart n'est abordable (les b\u00e2timents se construisent de nouveau)",
-    "Labo, dons et renforts : jamais ouverts avant l'h\u00f4tel de ville 3 ; labo absent : pas de nouvel essai pendant 20 min",
-    "Pose des b\u00e2timents : la coche \u2713 gris\u00e9e (emplacement occup\u00e9) et les petites coches sont reconnues ; un b\u00e2timent fant\u00f4me n'est plus laiss\u00e9 \u00e0 l'\u00e9cran",
-    "Apr\u00e8s un coffre de fin de combat, l'arm\u00e9e est relue au bon moment (plus de cycle d'attaque perdu)",
-    "Mode \u00ab Cr\u00e9er des comptes \u00bb : jusqu'\u00e0 3 essais par compte, attentes plus longues, un rat\u00e9 n'arr\u00eate plus le lot",
-    "Nouveau mode \u00ab Lier e-mail\u30106/11\u3011 \u00bb : le bot lie chaque compte enregistr\u00e9 \u00e0 une adresse e-mail neuve (une \u00e0 la fois), sans rien saisir",
-    "Bo\u00eete e-mail cr\u00e9\u00e9e par le bot (mail.tm) : adresse + mot de passe g\u00e9n\u00e9r\u00e9s, code Supercell lu et tap\u00e9 tout seul",
-    "Option \u00ab E-mail \u00bb : liste \u00ab Pseudo : adresse / mot de passe \u00bb, boutons Voir les codes, Copier et Partager ; fichier T\u00e9l\u00e9chargements/CocBot-adresses.txt",
-    "Cr\u00e9er des comptes : \u00ab Connexion perdue \u00bb en plein tutoriel ne l'arr\u00eate plus (R\u00c9ESSAYER touch\u00e9, reprise \u00e0 l'\u00e9cran reconnu)",
-    "T\u00e9l\u00e9phones VMOS (Android 13) : saisie du texte par petits morceaux et clavier virtuel referm\u00e9 avant \u00ab Envoyer \u00bb",
-    "Comptes avec clan : l'onglet Param\u00e8tres du profil est trouv\u00e9 m\u00eame quand il change de place",
-    "\u00ab Par cpte \u00bb : r\u00e9glages propres \u00e0 chaque compte (b\u00e2timents, labo, familiers, ouvriers, obstacles)"
+    "Comptes : le HDV de la fiche suit chaque mont\u00e9e d'h\u00f4tel de ville (la liste T\u00e9l\u00e9chargements/CocBot-comptes.txt reste \u00e0 jour)",
+    "Fen\u00eatres du jeu \u00e0 la connexion (Notifications, Sondage, raids) : ferm\u00e9es juste apr\u00e8s chaque changement de compte, avant les t\u00e2ches",
+    "Arm\u00e9e : compteur illisible (\u00e9cran du coffre\u2026) => retour au village puis nouvel essai complet"
   ],
-  "version_apk": 29934211,
+  "version_apk": 29934234,
   "apk": "CocBot.maj",
-  "apk_sha256": "0d6d6c66b10d3140d54ed588d1c750bac69b387e37443831d7ce4c5c06effc38",
-  "version_donnees": 202611301631,
+  "apk_sha256": "17733b31db6e6e79aa30ffd1e9054f76769ead8c43fdb8a7a0c7fd2392c80a2c",
+  "version_donnees": 202611301655,
   "donnees": "donnees.maj",
-  "donnees_sha256": "3955bf1fab46042b5095031df3ec03692b2f86c99a7aa4a57797769427c42033"
+  "donnees_sha256": "dd76a527db41248fa8223ebc331f7bb864ead928d03953a82ca2cd10c87704d0"
 }
