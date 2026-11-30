@@ -1,7 +1,10 @@
 {
   "chiffre": 1,
-  "nom": "1.06",
+  "nom": "1.07",
   "notes": [
+    "Remparts : le rempart de d\u00e9part est saisi au bon endroit (plus de canon s\u00e9lectionn\u00e9 par erreur) et pos\u00e9 dans un coin d\u00e9gag\u00e9, puis la rang\u00e9e se prolonge",
+    "Un ouvrier n'est plus gard\u00e9 pour les murs quand aucun rempart n'est abordable (les b\u00e2timents se construisent de nouveau)",
+    "Labo, dons et renforts : jamais ouverts avant l'h\u00f4tel de ville 3 ; labo absent : pas de nouvel essai pendant 20 min",
     "Pose des b\u00e2timents : la coche \u2713 gris\u00e9e (emplacement occup\u00e9) et les petites coches sont reconnues ; un b\u00e2timent fant\u00f4me n'est plus laiss\u00e9 \u00e0 l'\u00e9cran",
     "Apr\u00e8s un coffre de fin de combat, l'arm\u00e9e est relue au bon moment (plus de cycle d'attaque perdu)",
     "Mode \u00ab Cr\u00e9er des comptes \u00bb : jusqu'\u00e0 3 essais par compte, attentes plus longues, un rat\u00e9 n'arr\u00eate plus le lot",
@@ -13,10 +16,10 @@
     "Comptes avec clan : l'onglet Param\u00e8tres du profil est trouv\u00e9 m\u00eame quand il change de place",
     "\u00ab Par cpte \u00bb : r\u00e9glages propres \u00e0 chaque compte (b\u00e2timents, labo, familiers, ouvriers, obstacles)"
   ],
-  "version_apk": 29933655,
+  "version_apk": 29933719,
   "apk": "CocBot.maj",
-  "apk_sha256": "eafec7154e5669216da2df49df5646b4952b5bc1ab1556c13c5ee7bce150c57c",
-  "version_donnees": 202611300716,
+  "apk_sha256": "1ed8cc3ec7fd59eecaefa6b7432f800e18f8fa0447e85a37210813741dad7f04",
+  "version_donnees": 202611300820,
   "donnees": "donnees.maj",
-  "donnees_sha256": "32d3015505790224c0a8f0a143979824519376163745f320d2730af8dd9b87b8"
+  "donnees_sha256": "65512d0ea6f8250affc0def7511b533c7c5cccdbec610fd1c40121ff236062b9"
 }
