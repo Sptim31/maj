@@ -1,14 +1,15 @@
 {
   "chiffre": 1,
-  "nom": "1.23",
+  "nom": "1.24",
   "notes": [
-    "Remparts : pos\u00e9s ou am\u00e9lior\u00e9s seulement si \u00ab Garder 1 ouvrier (murs) \u00bb est coch\u00e9 dans Attaque ET \u00ab Rempart \u00bb coch\u00e9 dans B\u00e2timents (avant, les remparts neufs \u00e9taient pos\u00e9s m\u00eame d\u00e9coch\u00e9s)",
-    "D\u00e9fis (r\u00e9compenses) : pas de parcours si la pastille rouge est absente, et arr\u00eat d\u00e8s que la fin de la barre verte est visible (environ 30 s au lieu de 50 s)"
+    "R\u00e9serves : lues au tout d\u00e9but du passage d'un compte, AVANT de construire et d'attaquer (construire ne fait plus croire \u00ab pas plein \u00bb)",
+    "\u00c9lixir noir : lu en premier, avant de toucher les barres (la bulle \u00ab Max. \u00bb de l'or le cachait : un compte plein attaquait quand m\u00eame) ; bulle referm\u00e9e apr\u00e8s chaque lecture ; dernier \u00e9tat connu si la lecture \u00e9choue",
+    "Coffres : \u00e0 la connexion d'un compte, un coffre du bonus d'\u00e9toiles est ouvert tout de suite (cinq appuis) au lieu d'attendre jusqu'\u00e0 90 s"
   ],
-  "version_apk": 29935644,
+  "version_apk": 29935683,
   "apk": "CocBot.maj",
-  "apk_sha256": "4fad0b143c623e3c32ea90656a3fdbf1edb4db44ded3d28b4c2baf60e173d5be",
-  "version_donnees": 202612011625,
+  "apk_sha256": "7a8dce41ffd13f3e19f0028a5f48bfd95f09c6bbaae2f02ea12b648785315898",
+  "version_donnees": 202612011704,
   "donnees": "donnees.maj",
-  "donnees_sha256": "22b8e6133d2a613e3cbbf65b5797574cb7f1a508745733614c3658b7124966e2"
+  "donnees_sha256": "035abffa0f10ac22eee120ff9a62d16d13f95a4d7a926b98633e801126568277"
 }
