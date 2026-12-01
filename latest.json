@@ -1,13 +1,13 @@
 {
   "chiffre": 1,
-  "nom": "1.35",
+  "nom": "1.36",
   "notes": [
-    "Am\u00e9liorations : la fen\u00eatre \u00ab Avant d'am\u00e9liorer\u2026 \u00bb (l'HDV va attirer des adversaires plus forts) est maintenant valid\u00e9e avec \u00ab Continuer \u00bb : le bot ne reste plus bloqu\u00e9 dessus"
+    "Am\u00e9liorations : le Laboratoire est maintenant reconnu dans la liste (il \u00e9tait saut\u00e9 comme \u00ab d\u00e9coch\u00e9 \u00bb), ainsi que 17 autres b\u00e2timents (tour de sorciers, d\u00e9fense anti-a\u00e9rienne, tesla, arc-X, tour de l'enfer, monolithe, pi\u00e8ges, r\u00e9serve et foreuse d'\u00e9lixir noir\u2026)"
   ],
-  "version_apk": 29935934,
+  "version_apk": 29935953,
   "apk": "CocBot.maj",
-  "apk_sha256": "bad4788e615fc1be4758daf3270b0755a27d4f8f46be87daaf153a3dbe9b910b",
-  "version_donnees": 202612012115,
+  "apk_sha256": "653574a3a526ff0003fc54029b3178d9c1f05aa9f3e370d2645cd0424feffd4d",
+  "version_donnees": 202612012133,
   "donnees": "donnees.maj",
-  "donnees_sha256": "6ac3acc04ab2e01193d121516c31c2cd6c482e9399b6c1993ba77f80f3674178"
+  "donnees_sha256": "c9ddc86ae1baae179f01173d5208cbe7f05f3bc7d88374a5e3d727ea811b0a80"
 }
