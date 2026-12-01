@@ -1,15 +1,16 @@
 {
   "chiffre": 1,
-  "nom": "1.19",
+  "nom": "1.20",
   "notes": [
-    "Nouveaux b\u00e2timents : plus saut\u00e9s \u00e0 tort quand le bouton \u00ab Am\u00e9liorer \u00bb d'un b\u00e2timent rest\u00e9 s\u00e9lectionn\u00e9 s'affiche avant la coche de pose (la tour de sorciers est pos\u00e9e)",
-    "Case \u00ab H\u00f4tel de ville seulement jusqu'au niveau X \u00bb coch\u00e9e : l'HDV et rien d'autre ; s'il manque de l'or il attend l'or (les attaques continuent), les r\u00e9serves ne sont am\u00e9lior\u00e9es que si la r\u00e9serve d'or est d\u00e9j\u00e0 pleine",
-    "HDV bloqu\u00e9 par un b\u00e2timent requis : le Hall des h\u00e9ros est am\u00e9lior\u00e9 m\u00eame d\u00e9coch\u00e9"
+    "Plus aucune ligne technique sur le jeu (dur\u00e9es, \u00e9cran examin\u00e9\u2026) : elles restent dans le journal",
+    "Timer des comptes en pause en jeu : une seule ligne, de la m\u00eame taille que \u00ab v\u2026 \u00b7 ID n \u00bb, \u00e0 la suite de l'\u00e9tiquette",
+    "Mise \u00e0 jour dans le menu : compteur de 60 s, installation automatique si tu ne touches \u00e0 rien",
+    "Rapport (bouton \ud83d\udcc4) : version, compte, comptes en pause, r\u00e9glages et derniers \u00e9crans non reconnus joints"
   ],
-  "version_apk": 29935168,
+  "version_apk": 29935179,
   "apk": "CocBot.maj",
-  "apk_sha256": "be23081e82268af81f240b70d646f140b22abfb3a6392eb59cbb5ecaaf339a7c",
-  "version_donnees": 202612010829,
+  "apk_sha256": "bb41a1d5316b87a2982e9afead9fe7a5a37cacd7690b9ee2d2eb0a7d5708c1de",
+  "version_donnees": 202612010840,
   "donnees": "donnees.maj",
-  "donnees_sha256": "37db24552ae3446c32e7fc2c9b92c16c0b8b38d6d44093dca28a4fe4af5399be"
+  "donnees_sha256": "f99a9d8d31369016cd5638723c9ebf6d6c1949426d9aac7b02436d5d652a6ce4"
 }
