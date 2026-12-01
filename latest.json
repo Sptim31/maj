@@ -1,15 +1,14 @@
 {
   "chiffre": 1,
-  "nom": "1.17",
+  "nom": "1.18",
   "notes": [
-    "Corrige le blocage des comptes (\u00ab village introuvable \u00bb, \u00ab \u00e9cran inconnu 90 s \u00bb) : la liste des comptes en pause recouvrait le bouton \u00ab Combattre \u00bb ; elle dispara\u00eet avant le chargement du village",
-    "\u00c9tiquette \u00ab v\u2026 \u00b7 ID n \u00bb plus petite et tout en bas, sous le bouton \u00ab Combattre \u00bb",
-    "H\u00f4tel de ville : si \u00ab H\u00f4tel de ville seulement jusqu'au niveau X \u00bb n'est pas coch\u00e9e, tous les autres b\u00e2timents passent d'abord, l'HDV en dernier"
+    "Nouveaux b\u00e2timents : toujours pos\u00e9s (m\u00eame d\u00e9coch\u00e9s dans la grille B\u00e2timents, qui ne sert qu'aux am\u00e9liorations) ; la cabane d'ouvrier en gemmes reste exclue",
+    "D\u00e9marrage du bot : les pauses des comptes, le minuteur de repos et les attentes m\u00e9moris\u00e9es repartent \u00e0 z\u00e9ro"
   ],
-  "version_apk": 29935124,
+  "version_apk": 29935151,
   "apk": "CocBot.maj",
-  "apk_sha256": "01229778ce8f7d84dcca98650b321e4c6daa28bc7c83cb1f2058bcd4f95baac7",
-  "version_donnees": 202612010745,
+  "apk_sha256": "94e29d9f6cb358cf065f48ebf9581a0cda6019cc04501599b5c1293a77dc3238",
+  "version_donnees": 202612010811,
   "donnees": "donnees.maj",
-  "donnees_sha256": "4b83403973b6348a87d1a34f89e308e963c0138b5106211a556ea6dd404b4e5a"
+  "donnees_sha256": "3d5725b67cf1de19c551327367cc5530cdb8697fbf8ebc278633035a19ac49b6"
 }
