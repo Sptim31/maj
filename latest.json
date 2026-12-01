@@ -1,13 +1,13 @@
 {
   "chiffre": 1,
-  "nom": "1.34",
+  "nom": "1.35",
   "notes": [
-    "Affichage : les lignes de d\u00e9tail des am\u00e9liorations (HDV absent de la liste, HDV pas payable, rempart laiss\u00e9\u2026) ne s'affichent plus dans le jeu, seulement dans le journal"
+    "Am\u00e9liorations : la fen\u00eatre \u00ab Avant d'am\u00e9liorer\u2026 \u00bb (l'HDV va attirer des adversaires plus forts) est maintenant valid\u00e9e avec \u00ab Continuer \u00bb : le bot ne reste plus bloqu\u00e9 dessus"
   ],
-  "version_apk": 29935927,
+  "version_apk": 29935934,
   "apk": "CocBot.maj",
-  "apk_sha256": "2c76c3cb3763501b985003a2f8ed0c5dac26eb001c89aad4f788e5a5dacbc2b2",
-  "version_donnees": 202612012108,
+  "apk_sha256": "bad4788e615fc1be4758daf3270b0755a27d4f8f46be87daaf153a3dbe9b910b",
+  "version_donnees": 202612012115,
   "donnees": "donnees.maj",
-  "donnees_sha256": "1985307cd14c84dc04e36253b7021bd3668bf4c39a832920dfe7ae44f28ffd00"
+  "donnees_sha256": "6ac3acc04ab2e01193d121516c31c2cd6c482e9399b6c1993ba77f80f3674178"
 }
