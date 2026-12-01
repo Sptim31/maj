@@ -1,13 +1,13 @@
 {
   "chiffre": 1,
-  "nom": "1.29",
+  "nom": "1.30",
   "notes": [
-    "Affichage : les lignes \u00ab Obstacles : \u2026 \u00bb (trop cher, laiss\u00e9\u2026) ne s'affichent plus dans le jeu, seulement dans le journal"
+    "Am\u00e9liorations : si la ligne de l'h\u00f4tel de ville est introuvable dans la liste alors qu'un chantier tourne, l'HDV est consid\u00e9r\u00e9 d\u00e9j\u00e0 en am\u00e9lioration : le bot continue avec l'ouvrier libre au lieu d'attendre l'or"
   ],
-  "version_apk": 29935889,
+  "version_apk": 29935900,
   "apk": "CocBot.maj",
-  "apk_sha256": "6921d09a8d8ae8f678084422b3a9cd195e5cec5fd650cae5f819223f0fc9313d",
-  "version_donnees": 202612012030,
+  "apk_sha256": "2f25086c3a9674f32a0f1e00d1c1a2fa55b96270cae5784c038e8f9dbf2f513f",
+  "version_donnees": 202612012041,
   "donnees": "donnees.maj",
-  "donnees_sha256": "dd08cee6b7789afa58d5d9225f10e8bcb2d9578cc4b08898496a04a1be239a56"
+  "donnees_sha256": "de10579d47616887f496bc5f943f51bc65625c03011dd1e1185553fcf0fc429b"
 }
