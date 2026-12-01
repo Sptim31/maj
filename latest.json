@@ -1,13 +1,15 @@
 {
   "chiffre": 1,
-  "nom": "1.25",
+  "nom": "1.26",
   "notes": [
-    "Lecture des r\u00e9serves de bas en haut (\u00e9lixir noir, \u00e9lixir, or) : la bulle \u00ab Max. \u00bb d'une barre ne cache plus celles qu'il reste \u00e0 lire"
+    "Labo : jamais ouvert si le compte n'a pas de labo (le compteur du labo, en bas \u00e0 droite, est absent) ; panneau \u00ab D\u00e9bloquez le laboratoire \u00bb reconnu au cas o\u00f9",
+    "Obstacles : un deuxi\u00e8me toucher sur le m\u00eame obstacle avant de passer au suivant (le premier se perdait) ; les obstacles laiss\u00e9s sont expliqu\u00e9s dans le journal (trop cher, ressource, gemmes)",
+    "Obstacles : un prix en gemmes est refus\u00e9 dans tous les cas"
   ],
-  "version_apk": 29935685,
+  "version_apk": 29935843,
   "apk": "CocBot.maj",
-  "apk_sha256": "4acd70a0f8ebcc8db838fdd59cbfc924ac86b65414a9e383bc0ae615b95460c9",
-  "version_donnees": 202612011706,
+  "apk_sha256": "ddccb78c3858844ff31eab1876b463751b92edda65651a5e309f74e95a004a6b",
+  "version_donnees": 202612011944,
   "donnees": "donnees.maj",
-  "donnees_sha256": "d4f4a5447247cc3da87e414974266d6ccc9b14e5399a61ebaad9d6964fde9b06"
+  "donnees_sha256": "700b8e3da7900d0a97bf3b1061a712700ba2b0eb04cb6f9c591684741f08085f"
 }
