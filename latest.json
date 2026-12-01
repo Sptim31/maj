@@ -1,16 +1,14 @@
 {
   "chiffre": 1,
-  "nom": "1.20",
+  "nom": "1.21",
   "notes": [
-    "Plus aucune ligne technique sur le jeu (dur\u00e9es, \u00e9cran examin\u00e9\u2026) : elles restent dans le journal",
-    "Timer des comptes en pause en jeu : une seule ligne, de la m\u00eame taille que \u00ab v\u2026 \u00b7 ID n \u00bb, \u00e0 la suite de l'\u00e9tiquette",
-    "Mise \u00e0 jour dans le menu : compteur de 60 s, installation automatique si tu ne touches \u00e0 rien",
-    "Rapport (bouton \ud83d\udcc4) : version, compte, comptes en pause, r\u00e9glages et derniers \u00e9crans non reconnus joints"
+    "Timer de la dur\u00e9e de session du bot en bas \u00e0 droite du jeu (xJ xH xM xS, les unit\u00e9s pas encore atteintes ne s'affichent pas), de la m\u00eame taille que \u00ab v\u2026 \u00b7 ID n \u00bb",
+    "Bouton \u25b6 de la bulle : ouvre le menu du bot quand il n'est pas lanc\u00e9"
   ],
-  "version_apk": 29935179,
+  "version_apk": 29935193,
   "apk": "CocBot.maj",
-  "apk_sha256": "bb41a1d5316b87a2982e9afead9fe7a5a37cacd7690b9ee2d2eb0a7d5708c1de",
-  "version_donnees": 202612010840,
+  "apk_sha256": "3f2ff1c27f7ddbf06749ed98c30240d08941d9d3854a08f1a2316608a96b0e19",
+  "version_donnees": 202612010854,
   "donnees": "donnees.maj",
-  "donnees_sha256": "f99a9d8d31369016cd5638723c9ebf6d6c1949426d9aac7b02436d5d652a6ce4"
+  "donnees_sha256": "42cf20ac508072675bad78309e722728e98dc36ef214dcad36c2dd1b78032861"
 }
