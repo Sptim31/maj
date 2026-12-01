@@ -1,13 +1,13 @@
 {
   "chiffre": 1,
-  "nom": "1.30",
+  "nom": "1.31",
   "notes": [
-    "Am\u00e9liorations : si la ligne de l'h\u00f4tel de ville est introuvable dans la liste alors qu'un chantier tourne, l'HDV est consid\u00e9r\u00e9 d\u00e9j\u00e0 en am\u00e9lioration : le bot continue avec l'ouvrier libre au lieu d'attendre l'or"
+    "Am\u00e9liorations : le filtre \u00ab Nouv. \u00bb est mieux retir\u00e9 avant de lire la liste compl\u00e8te (le bandeau \u00ab Filtres activ\u00e9s \u00bb n'\u00e9tait pas encore dessin\u00e9 : le bot lisait la liste filtr\u00e9e, 1 seule ligne, et ne passait pas par les b\u00e2timents \u00e0 am\u00e9liorer)"
   ],
-  "version_apk": 29935900,
+  "version_apk": 29935908,
   "apk": "CocBot.maj",
-  "apk_sha256": "2f25086c3a9674f32a0f1e00d1c1a2fa55b96270cae5784c038e8f9dbf2f513f",
-  "version_donnees": 202612012041,
+  "apk_sha256": "24e8b0706a34e335619fb18fc4c4bc0f52c871b53f70962f2036118560d91670",
+  "version_donnees": 202612012049,
   "donnees": "donnees.maj",
-  "donnees_sha256": "de10579d47616887f496bc5f943f51bc65625c03011dd1e1185553fcf0fc429b"
+  "donnees_sha256": "9473bf0808f695592423f782058bf873c27bdcaad21a8dd68784675370edc2cf"
 }
