@@ -1,15 +1,14 @@
 {
   "chiffre": 1,
-  "nom": "1.22",
+  "nom": "1.23",
   "notes": [
-    "Labo : s'il n'a rien pu lancer (lignes verrouill\u00e9es ou inabordables), il n'est pas rouvert pendant 30 min pour ce compte",
-    "\u00c9crans inconnus : copi\u00e9s automatiquement dans /sdcard/CocBot/inconnus (les 40 derniers), lisibles par adb sans faire de rapport",
-    "D\u00e9marrage en plein combat : le bot reconna\u00eet le bouton rouge \u00ab Terminer la bataille \u00bb"
+    "Remparts : pos\u00e9s ou am\u00e9lior\u00e9s seulement si \u00ab Garder 1 ouvrier (murs) \u00bb est coch\u00e9 dans Attaque ET \u00ab Rempart \u00bb coch\u00e9 dans B\u00e2timents (avant, les remparts neufs \u00e9taient pos\u00e9s m\u00eame d\u00e9coch\u00e9s)",
+    "D\u00e9fis (r\u00e9compenses) : pas de parcours si la pastille rouge est absente, et arr\u00eat d\u00e8s que la fin de la barre verte est visible (environ 30 s au lieu de 50 s)"
   ],
-  "version_apk": 29935620,
+  "version_apk": 29935644,
   "apk": "CocBot.maj",
-  "apk_sha256": "b674cfdce152ddabda1e3abe84acdf6c60c4f64fd7b9f5c8b0bda75c58bda8d6",
-  "version_donnees": 202612011601,
+  "apk_sha256": "4fad0b143c623e3c32ea90656a3fdbf1edb4db44ded3d28b4c2baf60e173d5be",
+  "version_donnees": 202612011625,
   "donnees": "donnees.maj",
-  "donnees_sha256": "bb3e9ffaf61fd89701a445d3127a2141471cc0c51e76d1cddcecdafa0ba80545"
+  "donnees_sha256": "22b8e6133d2a613e3cbbf65b5797574cb7f1a508745733614c3658b7124966e2"
 }
