@@ -1,13 +1,13 @@
 {
   "chiffre": 1,
-  "nom": "1.36",
+  "nom": "1.37",
   "notes": [
-    "Am\u00e9liorations : le Laboratoire est maintenant reconnu dans la liste (il \u00e9tait saut\u00e9 comme \u00ab d\u00e9coch\u00e9 \u00bb), ainsi que 17 autres b\u00e2timents (tour de sorciers, d\u00e9fense anti-a\u00e9rienne, tesla, arc-X, tour de l'enfer, monolithe, pi\u00e8ges, r\u00e9serve et foreuse d'\u00e9lixir noir\u2026)"
+    "Am\u00e9liorations : l'Usine de sorts est maintenant reconnue dans la liste des b\u00e2timents"
   ],
-  "version_apk": 29935953,
+  "version_apk": 29935966,
   "apk": "CocBot.maj",
-  "apk_sha256": "653574a3a526ff0003fc54029b3178d9c1f05aa9f3e370d2645cd0424feffd4d",
-  "version_donnees": 202612012133,
+  "apk_sha256": "8fcc51d01bdcb44354619a13a9dece2de84d71b182b7d0929d87dc82ecf95a43",
+  "version_donnees": 202612012146,
   "donnees": "donnees.maj",
-  "donnees_sha256": "c9ddc86ae1baae179f01173d5208cbe7f05f3bc7d88374a5e3d727ea811b0a80"
+  "donnees_sha256": "2bc456c5695cf602cef8097a38405538490669c36633f83fe28ac08efc33db4a"
 }
