@@ -1,14 +1,15 @@
 {
   "chiffre": 1,
-  "nom": "1.18",
+  "nom": "1.19",
   "notes": [
-    "Nouveaux b\u00e2timents : toujours pos\u00e9s (m\u00eame d\u00e9coch\u00e9s dans la grille B\u00e2timents, qui ne sert qu'aux am\u00e9liorations) ; la cabane d'ouvrier en gemmes reste exclue",
-    "D\u00e9marrage du bot : les pauses des comptes, le minuteur de repos et les attentes m\u00e9moris\u00e9es repartent \u00e0 z\u00e9ro"
+    "Nouveaux b\u00e2timents : plus saut\u00e9s \u00e0 tort quand le bouton \u00ab Am\u00e9liorer \u00bb d'un b\u00e2timent rest\u00e9 s\u00e9lectionn\u00e9 s'affiche avant la coche de pose (la tour de sorciers est pos\u00e9e)",
+    "Case \u00ab H\u00f4tel de ville seulement jusqu'au niveau X \u00bb coch\u00e9e : l'HDV et rien d'autre ; s'il manque de l'or il attend l'or (les attaques continuent), les r\u00e9serves ne sont am\u00e9lior\u00e9es que si la r\u00e9serve d'or est d\u00e9j\u00e0 pleine",
+    "HDV bloqu\u00e9 par un b\u00e2timent requis : le Hall des h\u00e9ros est am\u00e9lior\u00e9 m\u00eame d\u00e9coch\u00e9"
   ],
-  "version_apk": 29935151,
+  "version_apk": 29935168,
   "apk": "CocBot.maj",
-  "apk_sha256": "94e29d9f6cb358cf065f48ebf9581a0cda6019cc04501599b5c1293a77dc3238",
-  "version_donnees": 202612010811,
+  "apk_sha256": "be23081e82268af81f240b70d646f140b22abfb3a6392eb59cbb5ecaaf339a7c",
+  "version_donnees": 202612010829,
   "donnees": "donnees.maj",
-  "donnees_sha256": "3d5725b67cf1de19c551327367cc5530cdb8697fbf8ebc278633035a19ac49b6"
+  "donnees_sha256": "37db24552ae3446c32e7fc2c9b92c16c0b8b38d6d44093dca28a4fe4af5399be"
 }
