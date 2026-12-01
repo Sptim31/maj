@@ -1,14 +1,15 @@
 {
   "chiffre": 1,
-  "nom": "1.21",
+  "nom": "1.22",
   "notes": [
-    "Timer de la dur\u00e9e de session du bot en bas \u00e0 droite du jeu (xJ xH xM xS, les unit\u00e9s pas encore atteintes ne s'affichent pas), de la m\u00eame taille que \u00ab v\u2026 \u00b7 ID n \u00bb",
-    "Bouton \u25b6 de la bulle : ouvre le menu du bot quand il n'est pas lanc\u00e9"
+    "Labo : s'il n'a rien pu lancer (lignes verrouill\u00e9es ou inabordables), il n'est pas rouvert pendant 30 min pour ce compte",
+    "\u00c9crans inconnus : copi\u00e9s automatiquement dans /sdcard/CocBot/inconnus (les 40 derniers), lisibles par adb sans faire de rapport",
+    "D\u00e9marrage en plein combat : le bot reconna\u00eet le bouton rouge \u00ab Terminer la bataille \u00bb"
   ],
-  "version_apk": 29935193,
+  "version_apk": 29935620,
   "apk": "CocBot.maj",
-  "apk_sha256": "3f2ff1c27f7ddbf06749ed98c30240d08941d9d3854a08f1a2316608a96b0e19",
-  "version_donnees": 202612010854,
+  "apk_sha256": "b674cfdce152ddabda1e3abe84acdf6c60c4f64fd7b9f5c8b0bda75c58bda8d6",
+  "version_donnees": 202612011601,
   "donnees": "donnees.maj",
-  "donnees_sha256": "42cf20ac508072675bad78309e722728e98dc36ef214dcad36c2dd1b78032861"
+  "donnees_sha256": "bb3e9ffaf61fd89701a445d3127a2141471cc0c51e76d1cddcecdafa0ba80545"
 }
