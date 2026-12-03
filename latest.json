@@ -1,15 +1,20 @@
 {
   "chiffre": 1,
-  "nom": "1.38",
+  "nom": "1.39",
   "notes": [
-    "Attaque : pose des troupes beaucoup plus rapide, et les zones rouges sont \u00e9vit\u00e9es",
-    "B\u00e2timents : la D\u00e9fense antia\u00e9rienne (et les noms longs) n'est plus prise pour un achat en gemmes",
-    "HDV : la fen\u00eatre \u00ab Am\u00e9lioration bloqu\u00e9e \u00bb est reconnue, plus de r\u00e9p\u00e9tition sans fin"
+    "Passe de saison : les r\u00e9compenses gratuites sont r\u00e9cup\u00e9r\u00e9es, coffres ouverts",
+    "Passe de saison : r\u00e9serve pleine, le surplus est vendu contre des gemmes",
+    "Marchand : l'objet gratuit de la semaine est pris",
+    "Remparts : correction de l'am\u00e9lioration par rang\u00e9e",
+    "Nouveaux b\u00e2timents : ils sont pos\u00e9s sur un endroit libre rep\u00e9r\u00e9 \u00e0 l'\u00e9cran",
+    "Bateau et am\u00e9liorations gratuites : ils sont lanc\u00e9s depuis la liste",
+    "Apr\u00e8s la r\u00e9paration du bateau : le bot suit le tutoriel du village des ouvriers",
+    "Village des ouvriers : le bateau du retour est mieux reconnu"
   ],
-  "version_apk": 29938037,
+  "version_apk": 29938618,
   "apk": "CocBot.maj",
-  "apk_sha256": "295992be3a68215886f396695939b8fa7d8827bbd35db39ebb52821b86c6c260",
-  "version_donnees": 202612030818,
+  "apk_sha256": "a02bbdcafc622ee18987139e498fcb82cd263c995a77e9e9de753c8d399a2a9d",
+  "version_donnees": 202612031823,
   "donnees": "donnees.maj",
-  "donnees_sha256": "035d3704f45e5b5639ed358fe8ec1bf724fa7197d686c900fe5f92138c01861f"
+  "donnees_sha256": "e0cece83951805ee698bafc30d3e854f589a326ce2c478931fde970c543dc65f"
 }
