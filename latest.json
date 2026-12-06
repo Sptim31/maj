@@ -1,20 +1,19 @@
 {
   "chiffre": 1,
-  "nom": "1.39",
+  "nom": "1.40",
   "notes": [
-    "Passe de saison : les r\u00e9compenses gratuites sont r\u00e9cup\u00e9r\u00e9es, coffres ouverts",
-    "Passe de saison : r\u00e9serve pleine, le surplus est vendu contre des gemmes",
-    "Marchand : l'objet gratuit de la semaine est pris",
-    "Remparts : correction de l'am\u00e9lioration par rang\u00e9e",
-    "Nouveaux b\u00e2timents : ils sont pos\u00e9s sur un endroit libre rep\u00e9r\u00e9 \u00e0 l'\u00e9cran",
-    "Bateau et am\u00e9liorations gratuites : ils sont lanc\u00e9s depuis la liste",
-    "Apr\u00e8s la r\u00e9paration du bateau : le bot suit le tutoriel du village des ouvriers",
-    "Village des ouvriers : le bateau du retour est mieux reconnu"
+    "Attaque : les foudres sont lanc\u00e9es sur les antia\u00e9riennes et les propulseurs d'air avant les troupes (plus de case) ; si aucune n'est reconnue, au centre",
+    "Attaque : la capacit\u00e9 du Roi est activ\u00e9e aussi quand il n'y a pas de carte ch\u00e2teau",
+    "Attaque : les cartes argent\u00e9es (y\u00e9tis) sont pos\u00e9es comme des troupes",
+    "R\u00e9compenses temporaires : le bouton \u00ab Utiliser \u00bb est mieux reconnu",
+    "Pause : plus aucune touche pendant la pause, et pas de relance du jeu apr\u00e8s une longue pause",
+    "Am\u00e9liorations : le bouton \u00ab Am\u00e9liorer \u00bb n'est plus ignor\u00e9 sur un appareil lent",
+    "Lancement : si le jeu est sur un autre compte que le premier du tour, le bot y va tout de suite"
   ],
-  "version_apk": 29938618,
+  "version_apk": 29942957,
   "apk": "CocBot.maj",
-  "apk_sha256": "a02bbdcafc622ee18987139e498fcb82cd263c995a77e9e9de753c8d399a2a9d",
-  "version_donnees": 202612031823,
+  "apk_sha256": "e61dab67a8d0d2f7b9aafd41f6ab157090a09da53ebaa10b30135a121b23a827",
+  "version_donnees": 202612061818,
   "donnees": "donnees.maj",
-  "donnees_sha256": "e0cece83951805ee698bafc30d3e854f589a326ce2c478931fde970c543dc65f"
+  "donnees_sha256": "5c7500e92bfef11200ed1c9fac31f131459b62e2a7074b95ff547748f742dbea"
 }
