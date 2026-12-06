@@ -1,13 +1,14 @@
 {
   "chiffre": 1,
-  "nom": "1.48",
+  "nom": "1.49",
   "notes": [
-    "R\u00e9serve temporaire : tous les bonus sont activ\u00e9s un par un (la liste se d\u00e9cale apr\u00e8s chaque activation, le bot ne s'arr\u00eate plus au premier)"
+    "Obstacles : un obstacle d\u00e9j\u00e0 supprim\u00e9, lanc\u00e9 ou laiss\u00e9 n est plus retouch\u00e9 quand la vue d\u00e9file",
+    "Obstacles : le journal indique la raison de chaque obstacle ignor\u00e9"
   ],
-  "version_apk": 29943242,
+  "version_apk": 29943283,
   "apk": "CocBot.maj",
-  "apk_sha256": "0788f6f3b282912c7d9a212655a3bfcf5772a692f01e4ced03db31833514d776",
-  "version_donnees": 202612062303,
+  "apk_sha256": "c3b32b20eef835a5256a9216ab21d35f57d718f20d638f9ac6caa28b16cfea0e",
+  "version_donnees": 202612062343,
   "donnees": "donnees.maj",
-  "donnees_sha256": "4327777173004d87c06b9cf9d907beebab7780274ff49a383ba9aaf1d55d34c4"
+  "donnees_sha256": "69b0fe4b2649477f499bdd467e0b1e4148a54a2c2f2b152f30d7ecff417194ed"
 }
