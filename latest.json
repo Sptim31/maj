@@ -1,13 +1,13 @@
 {
   "chiffre": 1,
-  "nom": "1.44",
+  "nom": "1.45",
   "notes": [
-    "Compteur d'arm\u00e9e : la pastille rouge \u00ab ! \u00bb n'est plus lue comme un 1 (20/401 \u2192 20/40), les arm\u00e9es incompl\u00e8tes ne bloquent plus l'attaque"
+    "Compte \u00e0 rebours du d\u00e9marrage automatique affich\u00e9 dans le menu, \u00e0 c\u00f4t\u00e9 de la version (en haut \u00e0 gauche) ; cl\u00e9 valide = le menu s\u2019ouvre directement ; seul un vrai toucher l\u2019annule"
   ],
-  "version_apk": 29943175,
+  "version_apk": 29943215,
   "apk": "CocBot.maj",
-  "apk_sha256": "33b15e1cefd727a35436bd75a380347a06194076e445563cdf256d6da2616202",
-  "version_donnees": 202612062155,
+  "apk_sha256": "fc694c97101cec9fd2c16481bef1cf3bd5ccc1cc54aaa477fdf8c62ef95e08a2",
+  "version_donnees": 202612062238,
   "donnees": "donnees.maj",
-  "donnees_sha256": "5ae779bbae3085b4a8229ce36990ed31f41b5cc8c39672460d117666d335abbb"
+  "donnees_sha256": "6d3f3b856b8c2d4f4f5db919a8b6eb4fa9544d2612aebcc16dfd0f7194485228"
 }
