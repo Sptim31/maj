@@ -2,12 +2,12 @@
   "chiffre": 1,
   "nom": "1.41",
   "notes": [
-    "Rejoindre un clan : le clavier est ferm\u00e9 avant de toucher le premier clan (VMOS)"
+    "Guide de la ligue (fl\u00e8che orange) : le bot touche ce que la fl\u00e8che d\u00e9signe (plan actif, 3 g\u00e9ants en renfort), jamais \u00ab S'inscrire \u00bb"
   ],
-  "version_apk": 29943004,
+  "version_apk": 29943046,
   "apk": "CocBot.maj",
-  "apk_sha256": "b7f2f157274df0bccaa80fe7077b56451512919cb116960284932a25b1dc090e",
-  "version_donnees": 202612061904,
+  "apk_sha256": "83dadef8e12e0afa7932a65ef5973d1464edeb8b9a5ca297c1e176e948225c5a",
+  "version_donnees": 202612062020,
   "donnees": "donnees.maj",
-  "donnees_sha256": "ff063a10777650eea14d0d8509fab219bd6e5fdc45ac919fe6518057c86f423a"
+  "donnees_sha256": "10438cf04de3047c574d7994d0cde86b0d46834003afe367276e61fded50fdd0"
 }
