@@ -1,13 +1,11 @@
 {
   "chiffre": 1,
-  "nom": "1.41",
-  "notes": [
-    "Guide de la ligue (fl\u00e8che orange) : le bot touche ce que la fl\u00e8che d\u00e9signe (plan actif, 3 g\u00e9ants en renfort), jamais \u00ab S'inscrire \u00bb"
-  ],
-  "version_apk": 29943046,
+  "nom": "1.42",
+  "notes": [],
+  "version_apk": 29943081,
   "apk": "CocBot.maj",
-  "apk_sha256": "83dadef8e12e0afa7932a65ef5973d1464edeb8b9a5ca297c1e176e948225c5a",
-  "version_donnees": 202612062020,
+  "apk_sha256": "9e08f34e977316440420d27babab8cd282466ae8e8e966197ca93accc92e24de",
+  "version_donnees": 202612062021,
   "donnees": "donnees.maj",
-  "donnees_sha256": "10438cf04de3047c574d7994d0cde86b0d46834003afe367276e61fded50fdd0"
+  "donnees_sha256": "8073e6777c2f4528efdc49aa09181da062567772a53c07e2bc85369abb1ef539"
 }
