@@ -1,13 +1,13 @@
 {
   "chiffre": 1,
-  "nom": "1.47",
+  "nom": "1.48",
   "notes": [
-    "Lancement : l'\u00e9cran de la cl\u00e9 revient en premier ; sans toucher, entr\u00e9e automatique dans le menu au bout de 10 s, puis le bot d\u00e9marre apr\u00e8s 60 s (compte \u00e0 rebours \u00e0 c\u00f4t\u00e9 de la version)"
+    "R\u00e9serve temporaire : tous les bonus sont activ\u00e9s un par un (la liste se d\u00e9cale apr\u00e8s chaque activation, le bot ne s'arr\u00eate plus au premier)"
   ],
-  "version_apk": 29943238,
+  "version_apk": 29943242,
   "apk": "CocBot.maj",
-  "apk_sha256": "018c9e1c3836570a26219b16665dcb3a3f5dee2011198aa5ccffaa78c52a0820",
-  "version_donnees": 202612062259,
+  "apk_sha256": "0788f6f3b282912c7d9a212655a3bfcf5772a692f01e4ced03db31833514d776",
+  "version_donnees": 202612062303,
   "donnees": "donnees.maj",
-  "donnees_sha256": "5b9e84af47dbb67f2234d22921c47dd06de7aea994c2494e53ef9b49066eb72c"
+  "donnees_sha256": "4327777173004d87c06b9cf9d907beebab7780274ff49a383ba9aaf1d55d34c4"
 }
