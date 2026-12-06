@@ -1,13 +1,15 @@
 {
   "chiffre": 1,
-  "nom": "1.45",
+  "nom": "1.46",
   "notes": [
-    "Compte \u00e0 rebours du d\u00e9marrage automatique affich\u00e9 dans le menu, \u00e0 c\u00f4t\u00e9 de la version (en haut \u00e0 gauche) ; cl\u00e9 valide = le menu s\u2019ouvre directement ; seul un vrai toucher l\u2019annule"
+    "R\u00e9serve temporaire : la fen\u00eatre \u00ab Consommer le casse-cro\u00fbte magique ? \u00bb est confirm\u00e9e (bouton \u00ab Utiliser \u00bb)",
+    "Tr\u00e9sorerie : le ch\u00e2teau du clan \u00ab RB Gp \u00bb est reconnu (nouvelle image)",
+    "Obstacles : si \u00ab Supprimer \u00bb est encore affich\u00e9 apr\u00e8s l'appui, il est retouch\u00e9 (2 fois au plus) avant de passer au suivant"
   ],
-  "version_apk": 29943215,
+  "version_apk": 29943232,
   "apk": "CocBot.maj",
-  "apk_sha256": "fc694c97101cec9fd2c16481bef1cf3bd5ccc1cc54aaa477fdf8c62ef95e08a2",
-  "version_donnees": 202612062238,
+  "apk_sha256": "c248be52c848a373f9bdc6fcbd5b5740f214fc9c67205a76d3156375be87b96a",
+  "version_donnees": 202612062253,
   "donnees": "donnees.maj",
-  "donnees_sha256": "6d3f3b856b8c2d4f4f5db919a8b6eb4fa9544d2612aebcc16dfd0f7194485228"
+  "donnees_sha256": "641e165a0706574271195f168f87c9d54bac3df22a97a9d54e522540ac481f0c"
 }
