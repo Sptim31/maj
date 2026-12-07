@@ -1,14 +1,15 @@
 {
   "chiffre": 1,
-  "nom": "1.53",
+  "nom": "1.54",
   "notes": [
-    "- \u00ab Impossible d'attaquer ce village \u00bb : le bot appuie sur Rentrer",
-    "- Tr\u00e9sorerie : ch\u00e2teau rep\u00e9r\u00e9 aussi par sa bulle au coffre"
+    "- Pose des troupes : le village est rep\u00e9r\u00e9 quelle que soit la position de la cam\u00e9ra, y compris sur d\u00e9cor sombre ou jaune",
+    "- Les quatre c\u00f4t\u00e9s sont utilis\u00e9s (le bot remonte la cam\u00e9ra pour le bas)",
+    "- Beaucoup moins de touches inutiles (nombre lu sur la carte)"
   ],
-  "version_apk": 29943858,
+  "version_apk": 29943886,
   "apk": "CocBot.maj",
-  "apk_sha256": "3df3cd1900e637acf2dcaf9ecd55ec93015f93e296542b8dcdc701ac248e51ea",
-  "version_donnees": 202612070919,
+  "apk_sha256": "705163e2d4ed09d2f92fe859af4cade159059eef49513292f24a0294a9666e7d",
+  "version_donnees": 202612070946,
   "donnees": "donnees.maj",
-  "donnees_sha256": "6027ce10ff861141275cc4a3f2cc67bd49d6946f9a56bbcbb01a18d193a054d6"
+  "donnees_sha256": "a49e77a04b11f4ea46b33650f9f9a3354973441845861d17c65f7edcc9b831be"
 }
