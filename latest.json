@@ -1,13 +1,14 @@
 {
   "chiffre": 1,
-  "nom": "1.52",
+  "nom": "1.53",
   "notes": [
-    "- B\u00e2timents : le bot lisait le compteur du laboratoire au lieu de celui des ouvriers"
+    "- \u00ab Impossible d'attaquer ce village \u00bb : le bot appuie sur Rentrer",
+    "- Tr\u00e9sorerie : ch\u00e2teau rep\u00e9r\u00e9 aussi par sa bulle au coffre"
   ],
-  "version_apk": 29943848,
+  "version_apk": 29943858,
   "apk": "CocBot.maj",
-  "apk_sha256": "cbd5b9a96d5a24fe65773a5c1baeb1921e08c53259ef30f8bfe6db1165dd47d9",
-  "version_donnees": 202612070908,
+  "apk_sha256": "3df3cd1900e637acf2dcaf9ecd55ec93015f93e296542b8dcdc701ac248e51ea",
+  "version_donnees": 202612070919,
   "donnees": "donnees.maj",
-  "donnees_sha256": "1d833338c6b916b4cca22aae70e1176fb718171a6ccbe33592e7784f1356cb96"
+  "donnees_sha256": "6027ce10ff861141275cc4a3f2cc67bd49d6946f9a56bbcbb01a18d193a054d6"
 }
