@@ -1,14 +1,18 @@
 {
   "chiffre": 1,
-  "nom": "1.49",
+  "nom": "1.50",
   "notes": [
-    "Obstacles : un obstacle d\u00e9j\u00e0 supprim\u00e9, lanc\u00e9 ou laiss\u00e9 n est plus retouch\u00e9 quand la vue d\u00e9file",
-    "Obstacles : le journal indique la raison de chaque obstacle ignor\u00e9"
+    "- Troupes pos\u00e9es sur l'herbe libre, juste autour du village (hors zone rouge)",
+    "- Obstacles : plus d'obstacle saut\u00e9, un essai rat\u00e9 est repris",
+    "- Menus rest\u00e9s ouverts referm\u00e9s",
+    "- Fl\u00e8che orange sur D\u00e9fis : r\u00e9compenses r\u00e9cup\u00e9r\u00e9es",
+    "- Tombes enlev\u00e9es",
+    "- Tr\u00e9sorerie : bouton et ch\u00e2teau mieux reconnus"
   ],
-  "version_apk": 29943283,
+  "version_apk": 29943826,
   "apk": "CocBot.maj",
-  "apk_sha256": "c3b32b20eef835a5256a9216ab21d35f57d718f20d638f9ac6caa28b16cfea0e",
-  "version_donnees": 202612062343,
+  "apk_sha256": "fc0170e9a71a729c94a28e869f7086f1fb21d9106a97ccfc81bcba94bdacae4d",
+  "version_donnees": 202612070846,
   "donnees": "donnees.maj",
-  "donnees_sha256": "69b0fe4b2649477f499bdd467e0b1e4148a54a2c2f2b152f30d7ecff417194ed"
+  "donnees_sha256": "474bac4d99907ac7067b4c601045514d03141e15777f8c28762fb07b63081cce"
 }
