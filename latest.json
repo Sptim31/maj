@@ -1,18 +1,15 @@
 {
   "chiffre": 1,
-  "nom": "1.50",
+  "nom": "1.51",
   "notes": [
-    "- Troupes pos\u00e9es sur l'herbe libre, juste autour du village (hors zone rouge)",
-    "- Obstacles : plus d'obstacle saut\u00e9, un essai rat\u00e9 est repris",
-    "- Menus rest\u00e9s ouverts referm\u00e9s",
-    "- Fl\u00e8che orange sur D\u00e9fis : r\u00e9compenses r\u00e9cup\u00e9r\u00e9es",
-    "- Tombes enlev\u00e9es",
-    "- Tr\u00e9sorerie : bouton et ch\u00e2teau mieux reconnus"
+    "- Fl\u00e8che sur D\u00e9fis : sur le passe de saison, rien n'est choisi ni vendu",
+    "- Obstacle au prix illisible : r\u00e9essay\u00e9",
+    "- Casse-cro\u00fbte ferm\u00e9 : plus rouvert par erreur"
   ],
-  "version_apk": 29943826,
+  "version_apk": 29943835,
   "apk": "CocBot.maj",
-  "apk_sha256": "fc0170e9a71a729c94a28e869f7086f1fb21d9106a97ccfc81bcba94bdacae4d",
-  "version_donnees": 202612070846,
+  "apk_sha256": "c1b5a649ae2c6e71d088b68d812a09b0fcef0beed20ec7d853636665bb924443",
+  "version_donnees": 202612070855,
   "donnees": "donnees.maj",
-  "donnees_sha256": "474bac4d99907ac7067b4c601045514d03141e15777f8c28762fb07b63081cce"
+  "donnees_sha256": "ab64eb180a21d2830630fbabf413d0e4265a180140e28201b3f1177e3f1a8dff"
 }
