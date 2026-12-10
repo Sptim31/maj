@@ -1,16 +1,29 @@
 {
   "chiffre": 1,
-  "nom": "1.55",
+  "nom": "1.56",
   "notes": [
-    "- Niveau d'h\u00f4tel de ville lu dans le jeu : \u00ab ne pas jouer HDV 6 et plus \u00bb et \u00ab HDV jusqu'au niveau N \u00bb fonctionnent",
-    "- Fen\u00eatres \u00ab tirelire \u00bb et \u00ab tournoi \u00bb referm\u00e9es (jamais d'inscription)",
-    "- Passe de saison : le bot attend qu'il s'affiche",
-    "- Tr\u00e9sorerie : l'ancienne position n'est plus essay\u00e9e en premier"
+    "Comptes neufs : les remparts offerts sont pos\u00e9s en rang\u00e9e (2 par appui) au lieu d'un par un",
+    "Remparts offerts : rien n'est jamais pay\u00e9 depuis leur ligne",
+    "Le bot repart tout seul quand le t\u00e9l\u00e9phone l'a ferm\u00e9 (m\u00e9moire pleine, plantage)",
+    "Apr\u00e8s une mise \u00e0 jour, le bot attend les droits root avant de repartir (il ne reste plus arr\u00eat\u00e9)",
+    "Apr\u00e8s une mise \u00e0 jour, un red\u00e9marrage ou une erreur, le bot reprend au dernier compte jou\u00e9 (plus au compte 1)",
+    "Un compte qui ne charge pas, qui plante ou qui est ouvert ailleurs ne bloque plus les autres : le bot passe au suivant",
+    "Trop d'erreurs sur un compte : le bot passe au suivant au lieu de s'arr\u00eater",
+    "Un seul tour (mode 8) : le bot s'arr\u00eate proprement \u00e0 la fin, et le d\u00e9marrage suivant refait tous les comptes",
+    "Changement de compte plus rapide",
+    "Les t\u00e2ches qui n'existent pas encore sur le compte sont saut\u00e9es (laboratoire, tr\u00e9sorerie, obstacles : \u00e0 partir de l'h\u00f4tel de ville 3)",
+    "H\u00f4tel de ville affich\u00e9 en rouge : le bot ne le croit plus en travaux, il attend l'or (case \u00ab jusqu'au niveau N \u00bb coch\u00e9e)",
+    "H\u00f4tel de ville : le niveau maximum choisi est v\u00e9rifi\u00e9 dans tous les cas",
+    "Nouveaux b\u00e2timents : le bot attend que le filtre \u00ab Nouv. \u00bb s'affiche et le referme bien",
+    "Ouvriers libres : le compteur n'est plus confondu avec celui du laboratoire",
+    "Arm\u00e9e : si les troupes choisies ne sont pas d\u00e9bloqu\u00e9es, elle est remplie avec des barbares et des arch\u00e8res",
+    "Attaque : \u00ab village impossible \u00e0 attaquer \u00bb => nouvelle recherche tout de suite (3 essais au plus)",
+    "Journal : il n'est plus effac\u00e9 quand il est plein, et chaque jour est dat\u00e9"
   ],
-  "version_apk": 29945511,
+  "version_apk": 29948289,
   "apk": "CocBot.maj",
-  "apk_sha256": "b15d35bcf3be40b235692f757393456a8e3702f08b2abfa3246514061104dbdf",
-  "version_donnees": 202612081251,
+  "apk_sha256": "2d8699b240ff17d7b356ece6af94542a22b230a56a63a7411f5819ec4fb93a33",
+  "version_donnees": 202612101109,
   "donnees": "donnees.maj",
-  "donnees_sha256": "bc8b2def4cdde5c93463249cd2e4371134fd5ed1a762f6c9b08827f4e6ba1694"
+  "donnees_sha256": "7a59704171af49dc1af8b845c893b0697153848a872298f50c402729b09383ea"
 }
