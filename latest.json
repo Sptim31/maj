@@ -1,29 +1,17 @@
 {
   "chiffre": 1,
-  "nom": "1.56",
+  "nom": "1.57",
   "notes": [
-    "Comptes neufs : les remparts offerts sont pos\u00e9s en rang\u00e9e (2 par appui) au lieu d'un par un",
-    "Remparts offerts : rien n'est jamais pay\u00e9 depuis leur ligne",
-    "Le bot repart tout seul quand le t\u00e9l\u00e9phone l'a ferm\u00e9 (m\u00e9moire pleine, plantage)",
-    "Apr\u00e8s une mise \u00e0 jour, le bot attend les droits root avant de repartir (il ne reste plus arr\u00eat\u00e9)",
-    "Apr\u00e8s une mise \u00e0 jour, un red\u00e9marrage ou une erreur, le bot reprend au dernier compte jou\u00e9 (plus au compte 1)",
-    "Un compte qui ne charge pas, qui plante ou qui est ouvert ailleurs ne bloque plus les autres : le bot passe au suivant",
-    "Trop d'erreurs sur un compte : le bot passe au suivant au lieu de s'arr\u00eater",
-    "Un seul tour (mode 8) : le bot s'arr\u00eate proprement \u00e0 la fin, et le d\u00e9marrage suivant refait tous les comptes",
-    "Changement de compte plus rapide",
-    "Les t\u00e2ches qui n'existent pas encore sur le compte sont saut\u00e9es (laboratoire, tr\u00e9sorerie, obstacles : \u00e0 partir de l'h\u00f4tel de ville 3)",
-    "H\u00f4tel de ville affich\u00e9 en rouge : le bot ne le croit plus en travaux, il attend l'or (case \u00ab jusqu'au niveau N \u00bb coch\u00e9e)",
-    "H\u00f4tel de ville : le niveau maximum choisi est v\u00e9rifi\u00e9 dans tous les cas",
-    "Nouveaux b\u00e2timents : le bot attend que le filtre \u00ab Nouv. \u00bb s'affiche et le referme bien",
-    "Ouvriers libres : le compteur n'est plus confondu avec celui du laboratoire",
-    "Arm\u00e9e : si les troupes choisies ne sont pas d\u00e9bloqu\u00e9es, elle est remplie avec des barbares et des arch\u00e8res",
-    "Attaque : \u00ab village impossible \u00e0 attaquer \u00bb => nouvelle recherche tout de suite (3 essais au plus)",
-    "Journal : il n'est plus effac\u00e9 quand il est plein, et chaque jour est dat\u00e9"
+    "Comptes neufs : le bouton \u00ab Nouv. \u00bb refonctionne, le bot retouche le filtre si le menu ne s'ouvre pas",
+    "Remparts offerts : la rang\u00e9e ne s'arr\u00eate plus quand le t\u00e9l\u00e9phone est lent \u00e0 afficher",
+    "Remparts offerts : le journal donne le nombre de remparts vraiment pos\u00e9s",
+    "Le menu d'un b\u00e2timent rest\u00e9 ouvert apr\u00e8s la pose est referm\u00e9",
+    "Potion de familier : le menu des familiers n'est plus ouvert avant l'h\u00f4tel de ville 14"
   ],
-  "version_apk": 29948289,
+  "version_apk": 29949124,
   "apk": "CocBot.maj",
-  "apk_sha256": "2d8699b240ff17d7b356ece6af94542a22b230a56a63a7411f5819ec4fb93a33",
-  "version_donnees": 202612101109,
+  "apk_sha256": "39e156fad2f52bb20f538cfd5c2b43eb79d42a9fd37af59bc2482389ebe80d2c",
+  "version_donnees": 202612110134,
   "donnees": "donnees.maj",
-  "donnees_sha256": "7a59704171af49dc1af8b845c893b0697153848a872298f50c402729b09383ea"
+  "donnees_sha256": "ae6abdc88116392e5f12fc54f6a70785d6e620078ab436478b2f3c251e652e9d"
 }
