@@ -1,17 +1,33 @@
 {
   "chiffre": 1,
-  "nom": "1.57",
+  "nom": "1.58",
   "notes": [
-    "Comptes neufs : le bouton \u00ab Nouv. \u00bb refonctionne, le bot retouche le filtre si le menu ne s'ouvre pas",
-    "Remparts offerts : la rang\u00e9e ne s'arr\u00eate plus quand le t\u00e9l\u00e9phone est lent \u00e0 afficher",
-    "Remparts offerts : le journal donne le nombre de remparts vraiment pos\u00e9s",
-    "Le menu d'un b\u00e2timent rest\u00e9 ouvert apr\u00e8s la pose est referm\u00e9",
-    "Potion de familier : le menu des familiers n'est plus ouvert avant l'h\u00f4tel de ville 14"
+    "\u00c9v\u00e9nement d'assemblage : en combat, le bot choisit la r\u00e9compense (la Rune d'abord, sinon celle au pouce lev\u00e9, jamais une r\u00e9serve pleine)",
+    "Forge : le bot ramasse le mat\u00e9riau, ouvre la forge une fois par compte et touche \u00ab Fabriquer \u00bb seulement quand les mat\u00e9riaux suffisent",
+    "Forge : le tutoriel de la forgeronne est pass\u00e9 tout seul et la publicit\u00e9 du pass est ferm\u00e9e par la croix (aucun achat, aucune gemme)",
+    "Nouveaux b\u00e2timents : le bot v\u00e9rifie que le filtre \u00ab Nouv. \u00bb est bien retir\u00e9 avant de passer aux am\u00e9liorations",
+    "Page \u00ab Aide \u00bb refaite et bouton \u00ab Importer du PC \u00bb retir\u00e9 : plus rien \u00e0 faire sur le PC",
+    "Liste des b\u00e2timents : le bot voit qu'il est en bas et ne glisse plus plusieurs fois pour rien",
+    "Maintenance du jeu : le bot attend sur le m\u00eame compte et touche \u00ab Actualiser \u00bb toutes les 3 minutes, sans mettre les comptes en pause",
+    "\u00c0 la connexion, la publicit\u00e9 du pass est ferm\u00e9e tout de suite par la croix",
+    "Tout en bas du menu : \u00ab Sauvegarder \u00bb et \u00ab R\u00e9cup\u00e9rer \u00bb les r\u00e9glages et les comptes dans les T\u00e9l\u00e9chargements du t\u00e9l\u00e9phone (rien sur internet)",
+    "R\u00e9cup\u00e9rer les comptes remet aussi leurs adresses e-mail et mots de passe dans la liste du bot : une nouvelle liaison ne les efface plus",
+    "Remplacer une sauvegarde des comptes ne l'efface plus : l'ancienne est gard\u00e9e sous un autre nom, affich\u00e9 \u00e0 l'\u00e9cran",
+    "Attaque plus rapide : les troupes sont pos\u00e9es avec deux doigts maintenus sur l'\u00e9cran (sinon un appui \u00e0 la fois, comme avant)",
+    "Le bot vide la barre : il v\u00e9rifie chaque carte, repasse sur ce qui reste, fait glisser la barre pour les cartes cach\u00e9es et \u00e9crit dans le journal s'il reste quelque chose",
+    "H\u00e9ros et engin de si\u00e8ge : une seule pose chacun, un h\u00e9ros d\u00e9j\u00e0 pos\u00e9 n'est plus retouch\u00e9 (sauf un appui pour lancer sa capacit\u00e9)",
+    "Pendant la pose, \u00ab Choisissez une r\u00e9compense ! \u00bb est trait\u00e9 avant chaque touche : les cartes ne sont plus crues vides \u00e0 cause de cette fen\u00eatre",
+    "D\u00e9cor sombre (No\u00ebl) : le bot voit de nouveau o\u00f9 il a le droit de poser les troupes",
+    "Changement de compte : au lancement du bot, le compte voulu est mis dans le jeu avant de l'ouvrir, le jeu d\u00e9marre directement dessus",
+    "Ouvriers : le compteur est mieux lu (\u00ab 2/6 \u00bb n'est plus pris pour 6, \u00ab 2/3 \u00bb pour 3)",
+    "\u00c9v\u00e9nement d'assemblage : la quantit\u00e9 sous les r\u00e9compenses est mieux lue (380 n'est plus pris pour 10)",
+    "Attaque : l'engin de si\u00e8ge s\u00e9lectionn\u00e9 n'est plus cru \u00ab pos\u00e9 \u00bb avant d'avoir touch\u00e9 l'herbe (pos\u00e9 une seule fois, jamais retouch\u00e9) ; le journal dit \u00ab pose jamais prouv\u00e9e \u00bb au lieu de mentir",
+    "Deux doigts : si l'\u00e9cran tactile annonce deux tailles diff\u00e9rentes (cas de certains t\u00e9l\u00e9phones cloud), le bot revient \u00e0 un appui \u00e0 la fois au lieu de poser les troupes \u00e0 c\u00f4t\u00e9"
   ],
-  "version_apk": 29949124,
+  "version_apk": 29953098,
   "apk": "CocBot.maj",
-  "apk_sha256": "39e156fad2f52bb20f538cfd5c2b43eb79d42a9fd37af59bc2482389ebe80d2c",
-  "version_donnees": 202612110134,
+  "apk_sha256": "132060d449ef95dd9ac5c5c50d3a89ea3ae5b7d13996e772674715140268a35b",
+  "version_donnees": 202612131930,
   "donnees": "donnees.maj",
-  "donnees_sha256": "ae6abdc88116392e5f12fc54f6a70785d6e620078ab436478b2f3c251e652e9d"
+  "donnees_sha256": "a2da16f67aa1ae53efaa2525451ad1567afc0e43c1a16f965e9a6e86c089159e"
 }
