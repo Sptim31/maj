@@ -1,16 +1,16 @@
 {
   "chiffre": 1,
-  "nom": "1.60",
+  "nom": "1.61",
   "notes": [
-    "La mise \u00e0 jour s'affiche sur l'\u00e9cran du t\u00e9l\u00e9phone, avant la cl\u00e9 et le menu",
-    "Installer ou Plus tard ; sans r\u00e9ponse, elle s'installe seule au bout de 60 s",
-    "Le bot ne d\u00e9marre jamais pendant une mise \u00e0 jour",
-    "Chrono de 60 s sur l'\u00e9cran de la cl\u00e9 ; le bouton Retour ne ferme plus le menu"
+    "Village des ouvriers : le bot sort le bateau de sous la barre des gemmes et rentre seul ; en cas d'\u00e9chec, le jeu est relanc\u00e9 plus vite",
+    "Am\u00e9liorations : la liste est referm\u00e9e avant d'\u00eatre rouverte (elle tombait sur les familiers ou la forge)",
+    "Bonus \u00e9toiles : le coffre qui suit est attendu et ouvert tout de suite",
+    "Arm\u00e9e et r\u00e9serves : un coffre ou une fen\u00eatre devant le village est ferm\u00e9 avant de continuer"
   ],
-  "version_apk": 29954454,
+  "version_apk": 29954662,
   "apk": "CocBot.maj",
-  "apk_sha256": "7e9133ee557018294152973f53e90d784ee443ca5c2b969704b3bf7f3f6b9e3f",
-  "version_donnees": 202612141756,
+  "apk_sha256": "9db9f73f9bce61b186febd78b69f1719c85d43df16356a718cbe9b9e25947177",
+  "version_donnees": 202612142140,
   "donnees": "donnees.maj",
-  "donnees_sha256": "22525ef62faed71bed8932b80fec6c203a0171dc45b0ce2e5487bf0d4dfa3a2f"
+  "donnees_sha256": "5342145b688c37c6611cc0b92d50e2b2ec65f04662a17d8a4e288eaea2a263e1"
 }
