@@ -1,29 +1,16 @@
 {
   "chiffre": 1,
-  "nom": "1.59",
+  "nom": "1.60",
   "notes": [
-    "Sorts du ch\u00e2teau de clan (\u00ab x2 \u00bb) : une carte avec un compteur en haut \u00e0 droite est une troupe ou un sort, jamais un h\u00e9ros ; ils sont maintenant lanc\u00e9s, m\u00eame apr\u00e8s avoir fait glisser la barre",
-    "R\u00e9serves : l'\u00e9lixir est enfin lu sur les comptes HDV 7 et plus (la bulle de l'or le cachait apr\u00e8s la lecture de l'\u00e9lixir noir)",
-    "R\u00e9serves : le journal dit toujours comment chaque r\u00e9serve a \u00e9t\u00e9 jug\u00e9e, plus jamais \u00ab ok \u00bb sans lecture",
-    "Option \u00ab \u00c9tabli \u00bb de l'\u00e9cran principal : coch\u00e9e, le bot am\u00e9liore les d\u00e9fenses de l'\u00c9tabli (or, \u00e9lixir ou \u00e9lixir noir) ; d\u00e9coch\u00e9e, il ne touche plus jamais ses 3 lignes. Nouveau, pas encore essay\u00e9 en jeu : surveillez la premi\u00e8re am\u00e9lioration.",
-    "\u00c9tabli : le bot lit la fen\u00eatre, v\u00e9rifie la ressource et le prix, puis touche seulement le bouton vert \u00ab Confirmer \u00bb (jamais le marteau, jamais une gemme).",
-    "\u00c9tabli de d\u00e9fenses : ses 3 lignes de la liste sont maintenant reconnues (avant : une seule sur trois).",
-    "Combat : le gros bouton vert de vitesse (1x, 2x, 4x) est maintenant trouv\u00e9 \u00e0 sa couleur, o\u00f9 qu'il se tienne \u00e0 droite de l'\u00e9cran (il changeait de place selon la mise en page et n'\u00e9tait jamais touch\u00e9) ; le bot le touche en son centre et relit son chiffre jusqu'\u00e0 \u00ab 4 \u00bb.",
-    "Combat : les troupes ne sont jamais pos\u00e9es sur la zone o\u00f9 se tient ce bouton.",
-    "R\u00e9compense \u00ab Choisissez une r\u00e9compense ! \u00bb : une carte marqu\u00e9e \u00ab Plein ! \u00bb (badge rouge, d\u00e9j\u00e0 au maximum) n'est plus jamais choisie, le jeu la refusait et le bot perdait plusieurs minutes \u00e0 retoucher. La Rune passe d'abord, puis un pouce lev\u00e9 non plein, puis les cartes de gauche \u00e0 droite ; si les trois sont pleines, la premi\u00e8re.",
-    "R\u00e9compense : le journal \u00e9crit maintenant ce qu'il a lu sur chaque carte (Rune, pouce, \u00ab plein \u00bb ou la r\u00e9serve).",
-    "Bandeau en jeu : il montre maintenant les recherches d'attaque (\u00ab Recherche 3/999 \u00b7 butin\u2026 \u2192 suivant \u00bb ou \u00ab \u2192 ATTAQUE \u00bb) ; le d\u00e9tail de la pose des troupes (\u00ab D\u00e9ploy\u00e9 \u00bb, \u00ab Ordre \u00bb, sorts, h\u00e9ros, r\u00e9compense) reste dans le Journal seulement. Les erreurs restent affich\u00e9es.",
-    "Noms des troupes, sorts et engins \u00e9crits en fran\u00e7ais partout (journal, bandeau, menus) : \u00ab Arch\u00e8re \u00bb, \u00ab Gu\u00e9risseuse \u00bb, \u00ab Cavali\u00e8re sylvestre \u00bb, \u00ab Chasseuse de t\u00eates \u00bb au lieu des noms avec tirets bas. Vos r\u00e9glages ne changent pas.",
-    "Pose des troupes : le bot mesure maintenant la vraie zone interdite de CE village avant de toucher quoi que ce soit, en lisant le trait rouge que le jeu dessine autour. Petit village : il pose juste \u00e0 c\u00f4t\u00e9 de lui. Gros village qui remplit la carte : il pose sur la bande fine du bord, l\u00e0 o\u00f9 elle existe.",
-    "Pose des troupes : il choisit tout de suite un c\u00f4t\u00e9 qui a de la place, et ne recommence plus trois fois sur un c\u00f4t\u00e9 enti\u00e8rement interdit. Si la pose h\u00e9site quand m\u00eame, l'\u00e9cran d'avant la pose est gard\u00e9 pour \u00eatre analys\u00e9.",
-    "Bandeau en jeu : chaque ligne \u00ab Recherche \u00bb s'affiche d\u00e8s que le village est jug\u00e9.",
-    "H\u00e9ros jamais pos\u00e9 (le \u00ab Duc \u00bb) corrig\u00e9 : l'herbe claire derri\u00e8re sa carte \u00e9tait prise pour sa barre de vie. Une barre de vie n'est plus reconnue que si c'est une vraie bande verte continue.",
-    "H\u00e9ros : pos\u00e9s comme l'engin de si\u00e8ge. La carte est touch\u00e9e une seule fois, le bot essaie plusieurs points d'herbe jusqu'\u00e0 voir la barre de vie (ou la carte grise) ; le journal ne dit \u00ab pos\u00e9 \u00bb et les capacit\u00e9s ne sont lanc\u00e9es que sur cette preuve."
+    "La mise \u00e0 jour s'affiche sur l'\u00e9cran du t\u00e9l\u00e9phone, avant la cl\u00e9 et le menu",
+    "Installer ou Plus tard ; sans r\u00e9ponse, elle s'installe seule au bout de 60 s",
+    "Le bot ne d\u00e9marre jamais pendant une mise \u00e0 jour",
+    "Chrono de 60 s sur l'\u00e9cran de la cl\u00e9 ; le bouton Retour ne ferme plus le menu"
   ],
-  "version_apk": 29954398,
+  "version_apk": 29954454,
   "apk": "CocBot.maj",
-  "apk_sha256": "27be0d27534db4a42255e75bc647888432675b4575dd9566a83b66faef02cf32",
-  "version_donnees": 202612141703,
+  "apk_sha256": "7e9133ee557018294152973f53e90d784ee443ca5c2b969704b3bf7f3f6b9e3f",
+  "version_donnees": 202612141756,
   "donnees": "donnees.maj",
-  "donnees_sha256": "559dafd9cc241a1799b785dc9ee2861123ca92ad1c29748fc317ec55ddb5d2ea"
+  "donnees_sha256": "22525ef62faed71bed8932b80fec6c203a0171dc45b0ce2e5487bf0d4dfa3a2f"
 }
