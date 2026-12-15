@@ -1,16 +1,14 @@
 {
   "chiffre": 1,
-  "nom": "1.61",
+  "nom": "1.62",
   "notes": [
-    "Village des ouvriers : le bot sort le bateau de sous la barre des gemmes et rentre seul ; en cas d'\u00e9chec, le jeu est relanc\u00e9 plus vite",
-    "Am\u00e9liorations : la liste est referm\u00e9e avant d'\u00eatre rouverte (elle tombait sur les familiers ou la forge)",
-    "Bonus \u00e9toiles : le coffre qui suit est attendu et ouvert tout de suite",
-    "Arm\u00e9e et r\u00e9serves : un coffre ou une fen\u00eatre devant le village est ferm\u00e9 avant de continuer"
+    "Village des ouvriers : le bateau est cherch\u00e9 plus loin (8 gliss\u00e9s vers le haut \u00e0 droite) et la recherche s'arr\u00eate quand la carte ne bouge plus ; le journal dit apr\u00e8s combien de gliss\u00e9s il est trouv\u00e9",
+    "Apr\u00e8s un combat : la fen\u00eatre \u00ab Bonus \u00e9toiles \u00bb (ou son coffre) arriv\u00e9e pendant la lecture des r\u00e9serves est prise avant de r\u00e9essayer, plus de \u00ab Arm\u00e9e : compteur illisible \u00bb derri\u00e8re"
   ],
-  "version_apk": 29954662,
+  "version_apk": 29955784,
   "apk": "CocBot.maj",
-  "apk_sha256": "9db9f73f9bce61b186febd78b69f1719c85d43df16356a718cbe9b9e25947177",
-  "version_donnees": 202612142140,
+  "apk_sha256": "413673cd7b030c9d9093d2273b986560e2ae7720dc2187c97c0e1aa606481776",
+  "version_donnees": 202612151609,
   "donnees": "donnees.maj",
-  "donnees_sha256": "5342145b688c37c6611cc0b92d50e2b2ec65f04662a17d8a4e288eaea2a263e1"
+  "donnees_sha256": "ebfea8a86007967a23e9602a06ef9ff1f2637231219df1384d79dbc3b02f4cb4"
 }
