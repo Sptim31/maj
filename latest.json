@@ -1,14 +1,23 @@
 {
   "chiffre": 1,
-  "nom": "1.62",
+  "nom": "1.63",
   "notes": [
-    "Village des ouvriers : le bateau est cherch\u00e9 plus loin (8 gliss\u00e9s vers le haut \u00e0 droite) et la recherche s'arr\u00eate quand la carte ne bouge plus ; le journal dit apr\u00e8s combien de gliss\u00e9s il est trouv\u00e9",
-    "Apr\u00e8s un combat : la fen\u00eatre \u00ab Bonus \u00e9toiles \u00bb (ou son coffre) arriv\u00e9e pendant la lecture des r\u00e9serves est prise avant de r\u00e9essayer, plus de \u00ab Arm\u00e9e : compteur illisible \u00bb derri\u00e8re"
+    "Le bot attaque en premier en arrivant sur un compte, les corv\u00e9es apr\u00e8s",
+    "Il construit avec l'\u00e9lixir pendant que l'or attend l'h\u00f4tel de ville, et agrandit la r\u00e9serve d'or si elle est trop petite",
+    "Le x4 est activ\u00e9 d\u00e8s qu'il appara\u00eet, m\u00eame pendant la pose des troupes",
+    "Pose des troupes corrig\u00e9e quand elles restaient dans la barre",
+    "Publicit\u00e9 du Pass or ferm\u00e9e par sa croix, jamais prise pour un coffre",
+    "Il ne clique plus sur des b\u00e2timents au hasard",
+    "D\u00e9bloqu\u00e9 : combats class\u00e9s, \u00ab Les combats commencent bient\u00f4t \u00bb, \u00ab H\u00f4tel de ville am\u00e9lior\u00e9 \u00bb, fen\u00eatre des h\u00e9ros",
+    "Laboratoire : il ressort tout de suite quand il n'y a rien \u00e0 faire",
+    "Butin adverse mieux lu sur les villages enneig\u00e9s",
+    "Remparts : pos\u00e9s si \u00ab Rempart \u00bb est coch\u00e9 ; am\u00e9lior\u00e9s seulement avec l'option des murs",
+    "Fen\u00eatre \u00ab Mise \u00e0 jour disponible \u00bb du jeu : ferm\u00e9e sans jamais toucher \u00ab Mettre \u00e0 jour \u00bb"
   ],
-  "version_apk": 29955784,
+  "version_apk": 29958991,
   "apk": "CocBot.maj",
-  "apk_sha256": "413673cd7b030c9d9093d2273b986560e2ae7720dc2187c97c0e1aa606481776",
-  "version_donnees": 202612151609,
+  "apk_sha256": "e9b394f1967912f848431bb76d8d36abd15df2b05de0400f55b324bffbbfa7aa",
+  "version_donnees": 202612172131,
   "donnees": "donnees.maj",
-  "donnees_sha256": "ebfea8a86007967a23e9602a06ef9ff1f2637231219df1384d79dbc3b02f4cb4"
+  "donnees_sha256": "a7e38aed3c6b441469b9a54cb1340bf81be35b5ad6481e966b5833fc0915d98e"
 }
