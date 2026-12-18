@@ -1,23 +1,16 @@
 {
   "chiffre": 1,
-  "nom": "1.63",
+  "nom": "1.64",
   "notes": [
-    "Le bot attaque en premier en arrivant sur un compte, les corv\u00e9es apr\u00e8s",
-    "Il construit avec l'\u00e9lixir pendant que l'or attend l'h\u00f4tel de ville, et agrandit la r\u00e9serve d'or si elle est trop petite",
-    "Le x4 est activ\u00e9 d\u00e8s qu'il appara\u00eet, m\u00eame pendant la pose des troupes",
-    "Pose des troupes corrig\u00e9e quand elles restaient dans la barre",
-    "Publicit\u00e9 du Pass or ferm\u00e9e par sa croix, jamais prise pour un coffre",
-    "Il ne clique plus sur des b\u00e2timents au hasard",
-    "D\u00e9bloqu\u00e9 : combats class\u00e9s, \u00ab Les combats commencent bient\u00f4t \u00bb, \u00ab H\u00f4tel de ville am\u00e9lior\u00e9 \u00bb, fen\u00eatre des h\u00e9ros",
-    "Laboratoire : il ressort tout de suite quand il n'y a rien \u00e0 faire",
-    "Butin adverse mieux lu sur les villages enneig\u00e9s",
-    "Remparts : pos\u00e9s si \u00ab Rempart \u00bb est coch\u00e9 ; am\u00e9lior\u00e9s seulement avec l'option des murs",
-    "Fen\u00eatre \u00ab Mise \u00e0 jour disponible \u00bb du jeu : ferm\u00e9e sans jamais toucher \u00ab Mettre \u00e0 jour \u00bb"
+    "D\u00e9marrage : le bot d\u00e9zoome puis lit l'or et l'\u00e9lixir sans toucher \u00e0 la carte, plus de clics sur les b\u00e2timents",
+    "Pour fermer un menu de b\u00e2timent il n'appuie que sur de l'herbe vide, loin de tout b\u00e2timent, sinon il ne touche \u00e0 rien",
+    "Nouveaux b\u00e2timents : de nouveau pos\u00e9s avec le nouvel affichage du jeu (lignes \u00ab Nouv. \u00bb sur fond bleu)",
+    "Recherche d'adversaires : l'affichage montre le bon chiffre (\u00ab 1/10 \u00bb avec l'attaque forc\u00e9e \u00e0 10, plus \u00ab 1/999 \u00bb)"
   ],
-  "version_apk": 29958991,
+  "version_apk": 29959407,
   "apk": "CocBot.maj",
-  "apk_sha256": "e9b394f1967912f848431bb76d8d36abd15df2b05de0400f55b324bffbbfa7aa",
-  "version_donnees": 202612172131,
+  "apk_sha256": "459bf71d93d3ce41bf694213897302c0595673f231a1f9844e1bbf3966de086b",
+  "version_donnees": 202612180427,
   "donnees": "donnees.maj",
-  "donnees_sha256": "a7e38aed3c6b441469b9a54cb1340bf81be35b5ad6481e966b5833fc0915d98e"
+  "donnees_sha256": "d17a66ef5ba32c20e515050d6c22cd66dee16609dc6f9074465a6081b7dace68"
 }
