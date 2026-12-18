@@ -1,15 +1,15 @@
 {
   "chiffre": 1,
-  "nom": "1.65",
+  "nom": "1.66",
   "notes": [
-    "H\u00f4tel de ville : sa ligne est de nouveau reconnue dans la liste (le jeu l'avait chang\u00e9e) : l'or est gard\u00e9 pour lui comme vous l'avez r\u00e9gl\u00e9",
-    "Renforts : il n'appuie plus sur le bouton de demande quand il est gris\u00e9 (d\u00e9j\u00e0 demand\u00e9 ou ch\u00e2teau plein)",
-    "Case \u00ab HDV jusqu'au niveau \u00bb d\u00e9coch\u00e9e : une ligne qui \u00e9choue n'est plus r\u00e9essay\u00e9e sans fin avant l'h\u00f4tel de ville"
+    "Mises \u00e0 jour : le bot les cherche maintenant \u00e0 chaque changement de compte (au plus toutes les 30 minutes) au lieu d'attendre la fin du tour de tous les comptes",
+    "Bulle : un carr\u00e9 rouge arr\u00eate le bot en gardant la bulle, puis devient \u25b6 pour relancer (le menu se rouvre) ; la croix ferme toujours tout",
+    "Bulle : elle ne saute plus. Pour la d\u00e9placer, gardez le doigt dessus puis glissez ; le bot attend tant que vous vous en servez"
   ],
-  "version_apk": 29960158,
+  "version_apk": 29960262,
   "apk": "CocBot.maj",
-  "apk_sha256": "4b6ffc1504ac53d641bc75949cbcab0eee2e3f4d000d53559ad5ce6be56056a3",
-  "version_donnees": 202612181659,
+  "apk_sha256": "15151a9c1cda23d1e98d8ecb35f5392042522e6148bdf02477737dc137aa0f48",
+  "version_donnees": 202612181842,
   "donnees": "donnees.maj",
-  "donnees_sha256": "6646056756c304b1b075e83577227685baa3aa9010f477868f9eab6e6e7e304a"
+  "donnees_sha256": "75db2f753336c7463da1c862d37dd6c980ffbabd1e446508129cfce8105d03d6"
 }
