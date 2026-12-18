@@ -1,16 +1,15 @@
 {
   "chiffre": 1,
-  "nom": "1.64",
+  "nom": "1.65",
   "notes": [
-    "D\u00e9marrage : le bot d\u00e9zoome puis lit l'or et l'\u00e9lixir sans toucher \u00e0 la carte, plus de clics sur les b\u00e2timents",
-    "Pour fermer un menu de b\u00e2timent il n'appuie que sur de l'herbe vide, loin de tout b\u00e2timent, sinon il ne touche \u00e0 rien",
-    "Nouveaux b\u00e2timents : de nouveau pos\u00e9s avec le nouvel affichage du jeu (lignes \u00ab Nouv. \u00bb sur fond bleu)",
-    "Recherche d'adversaires : l'affichage montre le bon chiffre (\u00ab 1/10 \u00bb avec l'attaque forc\u00e9e \u00e0 10, plus \u00ab 1/999 \u00bb)"
+    "H\u00f4tel de ville : sa ligne est de nouveau reconnue dans la liste (le jeu l'avait chang\u00e9e) : l'or est gard\u00e9 pour lui comme vous l'avez r\u00e9gl\u00e9",
+    "Renforts : il n'appuie plus sur le bouton de demande quand il est gris\u00e9 (d\u00e9j\u00e0 demand\u00e9 ou ch\u00e2teau plein)",
+    "Case \u00ab HDV jusqu'au niveau \u00bb d\u00e9coch\u00e9e : une ligne qui \u00e9choue n'est plus r\u00e9essay\u00e9e sans fin avant l'h\u00f4tel de ville"
   ],
-  "version_apk": 29959407,
+  "version_apk": 29960158,
   "apk": "CocBot.maj",
-  "apk_sha256": "459bf71d93d3ce41bf694213897302c0595673f231a1f9844e1bbf3966de086b",
-  "version_donnees": 202612180427,
+  "apk_sha256": "4b6ffc1504ac53d641bc75949cbcab0eee2e3f4d000d53559ad5ce6be56056a3",
+  "version_donnees": 202612181659,
   "donnees": "donnees.maj",
-  "donnees_sha256": "d17a66ef5ba32c20e515050d6c22cd66dee16609dc6f9074465a6081b7dace68"
+  "donnees_sha256": "6646056756c304b1b075e83577227685baa3aa9010f477868f9eab6e6e7e304a"
 }
