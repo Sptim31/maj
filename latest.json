@@ -1,15 +1,14 @@
 {
   "chiffre": 1,
-  "nom": "1.67",
+  "nom": "1.68",
   "notes": [
-    "Plus rapide : d\u00e9zoom par un seul geste (quelques secondes au lieu de 6 \u00e0 9 sur les t\u00e9l\u00e9phones cloud), et une seule fois au d\u00e9but de chaque compte",
-    "Plus rapide : la liste des ouvriers est referm\u00e9e aussit\u00f4t apr\u00e8s une am\u00e9lioration, et les obstacles trop chers sont pass\u00e9s bien plus vite",
-    "Attaque : pose \u00e0 deux doigts aussi sur les t\u00e9l\u00e9phones o\u00f9 elle \u00e9tait impossible (sinon un appui \u00e0 la fois, comme avant)"
+    "Attaque : retour \u00e0 la pose un appui \u00e0 la fois sur les t\u00e9l\u00e9phones cloud (la pose \u00e0 deux doigts de la 1.67 \u00e9tait trop lente)",
+    "Arm\u00e9e : le compteur est mieux lu (une arm\u00e9e pleine n'est plus remplie \u00e0 nouveau) et une troupe pas d\u00e9bloqu\u00e9e n'est plus cherch\u00e9e \u00e0 chaque passage"
   ],
-  "version_apk": 29961095,
+  "version_apk": 29961117,
   "apk": "CocBot.maj",
-  "apk_sha256": "a36478b6ab8690c7ac56811e5665d5fd636fcec378fa195b85ac70e259756cc0",
-  "version_donnees": 202612190836,
+  "apk_sha256": "d9a64fff52426efabb12ed68da4699b8514aa18241635101fa1c4ca3d3e19aff",
+  "version_donnees": 202612190857,
   "donnees": "donnees.maj",
-  "donnees_sha256": "07faf2eed5c4692ca3d4c37c4f603d0109d062c23615f30c652a31cdcf73b194"
+  "donnees_sha256": "6fd1b403a4a0b0a0eb12cb98de8935c123c264721696db468b5c51914cf18070"
 }
