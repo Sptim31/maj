@@ -1,15 +1,15 @@
 {
   "chiffre": 1,
-  "nom": "1.66",
+  "nom": "1.67",
   "notes": [
-    "Mises \u00e0 jour : le bot les cherche maintenant \u00e0 chaque changement de compte (au plus toutes les 30 minutes) au lieu d'attendre la fin du tour de tous les comptes",
-    "Bulle : un carr\u00e9 rouge arr\u00eate le bot en gardant la bulle, puis devient \u25b6 pour relancer (le menu se rouvre) ; la croix ferme toujours tout",
-    "Bulle : elle ne saute plus. Pour la d\u00e9placer, gardez le doigt dessus puis glissez ; le bot attend tant que vous vous en servez"
+    "Plus rapide : d\u00e9zoom par un seul geste (quelques secondes au lieu de 6 \u00e0 9 sur les t\u00e9l\u00e9phones cloud), et une seule fois au d\u00e9but de chaque compte",
+    "Plus rapide : la liste des ouvriers est referm\u00e9e aussit\u00f4t apr\u00e8s une am\u00e9lioration, et les obstacles trop chers sont pass\u00e9s bien plus vite",
+    "Attaque : pose \u00e0 deux doigts aussi sur les t\u00e9l\u00e9phones o\u00f9 elle \u00e9tait impossible (sinon un appui \u00e0 la fois, comme avant)"
   ],
-  "version_apk": 29960262,
+  "version_apk": 29961095,
   "apk": "CocBot.maj",
-  "apk_sha256": "15151a9c1cda23d1e98d8ecb35f5392042522e6148bdf02477737dc137aa0f48",
-  "version_donnees": 202612181842,
+  "apk_sha256": "a36478b6ab8690c7ac56811e5665d5fd636fcec378fa195b85ac70e259756cc0",
+  "version_donnees": 202612190836,
   "donnees": "donnees.maj",
-  "donnees_sha256": "75db2f753336c7463da1c862d37dd6c980ffbabd1e446508129cfce8105d03d6"
+  "donnees_sha256": "07faf2eed5c4692ca3d4c37c4f603d0109d062c23615f30c652a31cdcf73b194"
 }
