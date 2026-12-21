@@ -1,14 +1,20 @@
 {
   "chiffre": 1,
-  "nom": "1.68",
+  "nom": "1.69",
   "notes": [
-    "Attaque : retour \u00e0 la pose un appui \u00e0 la fois sur les t\u00e9l\u00e9phones cloud (la pose \u00e0 deux doigts de la 1.67 \u00e9tait trop lente)",
-    "Arm\u00e9e : le compteur est mieux lu (une arm\u00e9e pleine n'est plus remplie \u00e0 nouveau) et une troupe pas d\u00e9bloqu\u00e9e n'est plus cherch\u00e9e \u00e0 chaque passage"
+    "Murs : un rempart neuf se pose sur une place libre, puis on glisse depuis sa fl\u00e8che jusqu'au bout : toute la ligne d'un coup, qui passe par-dessus b\u00e2timents et obstacles. Plus de remparts pos\u00e9s un par un aux quatre coins",
+    "Pose des troupes : autour des b\u00e2timents seulement (plus au bout des rang\u00e9es de murs) ; paquets d'appuis plus gros, bien plus rapide",
+    "Sorts : le bot remplit les sorts choisis dans \u00ab Arm\u00e9e \u00bb (foudre et soin pour commencer)",
+    "Ch\u00e2teau de clan : choisissez les troupes \u00e0 demander dans \u00ab Composition d'arm\u00e9e \u00bb ; le bot les pose et envoie la demande (jamais de m\u00e9dailles ni de gemmes)",
+    "T\u00e2ches g\u00e9n\u00e9rales : nouvelle case \u00ab R\u00e9compenses du profil \u00bb (succ\u00e8s : gemmes et exp\u00e9rience gratuites) ; le bot n'ouvre le Profil que s'il y a une pastille rouge sur le portrait",
+    "Village des ouvriers : le tutoriel rest\u00e9 ouvert est maintenant termin\u00e9, le compte ne reste plus bloqu\u00e9",
+    "Fl\u00e8che orange des guides du jeu : le bot touche ce qu'elle d\u00e9signe (une fois toutes les 2 h par compte, jamais de gemmes)",
+    "Barre d'attaque : une case vide devant le d\u00e9cor n'est plus prise pour un h\u00e9ros ; cartes ballon et sorcier reconnues"
   ],
-  "version_apk": 29961117,
+  "version_apk": 29964072,
   "apk": "CocBot.maj",
-  "apk_sha256": "d9a64fff52426efabb12ed68da4699b8514aa18241635101fa1c4ca3d3e19aff",
-  "version_donnees": 202612190857,
+  "apk_sha256": "b0471fdcd2179655c3f5556a8069fe3dc59582299b189ab6668575b19575d04c",
+  "version_donnees": 202612211013,
   "donnees": "donnees.maj",
-  "donnees_sha256": "6fd1b403a4a0b0a0eb12cb98de8935c123c264721696db468b5c51914cf18070"
+  "donnees_sha256": "d036ee57117d4568613b16686a3525241e1d0cf47dd3d0b8b7051d5a7391a360"
 }
