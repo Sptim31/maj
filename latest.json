@@ -1,20 +1,18 @@
 {
   "chiffre": 1,
-  "nom": "1.69",
+  "nom": "1.70",
   "notes": [
-    "Murs : un rempart neuf se pose sur une place libre, puis on glisse depuis sa fl\u00e8che jusqu'au bout : toute la ligne d'un coup, qui passe par-dessus b\u00e2timents et obstacles. Plus de remparts pos\u00e9s un par un aux quatre coins",
-    "Pose des troupes : autour des b\u00e2timents seulement (plus au bout des rang\u00e9es de murs) ; paquets d'appuis plus gros, bien plus rapide",
-    "Sorts : le bot remplit les sorts choisis dans \u00ab Arm\u00e9e \u00bb (foudre et soin pour commencer)",
-    "Ch\u00e2teau de clan : choisissez les troupes \u00e0 demander dans \u00ab Composition d'arm\u00e9e \u00bb ; le bot les pose et envoie la demande (jamais de m\u00e9dailles ni de gemmes)",
-    "T\u00e2ches g\u00e9n\u00e9rales : nouvelle case \u00ab R\u00e9compenses du profil \u00bb (succ\u00e8s : gemmes et exp\u00e9rience gratuites) ; le bot n'ouvre le Profil que s'il y a une pastille rouge sur le portrait",
-    "Village des ouvriers : le tutoriel rest\u00e9 ouvert est maintenant termin\u00e9, le compte ne reste plus bloqu\u00e9",
-    "Fl\u00e8che orange des guides du jeu : le bot touche ce qu'elle d\u00e9signe (une fois toutes les 2 h par compte, jamais de gemmes)",
-    "Barre d'attaque : une case vide devant le d\u00e9cor n'est plus prise pour un h\u00e9ros ; cartes ballon et sorcier reconnues"
+    "Les r\u00e9compenses passent en premier (profil, hall des h\u00e9ros, boutique), puis les am\u00e9liorations et le labo, puis l'attaque.",
+    "Profil : le bot attend la fin du chargement avant de chercher la r\u00e9compense.",
+    "Hall des h\u00e9ros : il pose la banni\u00e8re de h\u00e9ros (elle bloquait l'h\u00f4tel de ville) et prend les r\u00e9compenses d'Aventure.",
+    "Cabane d'ouvrier : achet\u00e9e quand elle co\u00fbte 500 gemmes et que la case est coch\u00e9e (elle ne l'\u00e9tait jamais d\u00e8s l'HDV 7).",
+    "Boutique : le bon onglet \u00ab Offres \u00bb est ouvert. Nouvelle case \u00ab Cadeau gratuit de la boutique \u00bb, \u00e0 cocher.",
+    "Labo : les recherches verrouill\u00e9es ne sont plus touch\u00e9es."
   ],
-  "version_apk": 29964072,
+  "version_apk": 29964161,
   "apk": "CocBot.maj",
-  "apk_sha256": "b0471fdcd2179655c3f5556a8069fe3dc59582299b189ab6668575b19575d04c",
-  "version_donnees": 202612211013,
+  "apk_sha256": "f7b4cd1593c04288fea71ba618baef16225562eb96d18dcf22e7fe183c58e57b",
+  "version_donnees": 202612211141,
   "donnees": "donnees.maj",
-  "donnees_sha256": "d036ee57117d4568613b16686a3525241e1d0cf47dd3d0b8b7051d5a7391a360"
+  "donnees_sha256": "b3ea741ef491d857cb22e53e4e0aa485dede21c3181c32ea48a9e62bf39aadc7"
 }
