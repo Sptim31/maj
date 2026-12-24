@@ -1,15 +1,14 @@
 {
   "chiffre": 1,
-  "nom": "1.71",
+  "nom": "1.72",
   "notes": [
-    "Boutique du jeu : quand une ligne pay\u00e9e en gemmes ouvre \u00ab B\u00e2timents et pi\u00e8ges \u00bb avec la fl\u00e8che orange, le bot prend la carte d\u00e9sign\u00e9e (la cabane d'ouvrier seulement \u00e0 500 gemmes, jamais un autre prix en gemmes).",
-    "Hall des h\u00e9ros : si l'h\u00f4tel de ville exige la banni\u00e8re et que le hall n'est pas trouv\u00e9, le journal le dit et l'\u00e9cran est gard\u00e9.",
-    "Cabane : le prix lu est \u00e9crit au journal (\u00ab cabane \u00e0 N gemmes laiss\u00e9e \u00bb)."
+    "Boutique : quand le cadeau gratuit est un objet \u00e0 poser (\u00ab Banni\u00e8re bouclier \u00bb), le bot le pose sur une place libre au lieu de l'annuler \u00e0 chaque compte (le plateau \u00ab B\u00e2timents non plac\u00e9s \u00bb restait ouvert).",
+    "Boutique : le bot laisse au jeu jusqu'\u00e0 8 secondes pour proposer la pose apr\u00e8s \u00ab Offre sp\u00e9ciale re\u00e7ue \u00bb."
   ],
-  "version_apk": 29968391,
+  "version_apk": 29968410,
   "apk": "CocBot.maj",
-  "apk_sha256": "d70733db7e43aa5b978b9520c611da79a1287279629571572ba703202e331dbe",
-  "version_donnees": 202612241012,
+  "apk_sha256": "736ce500bf7b95030ea09374933cb7394e5cde2eba4eafba81b56d8a20c0950d",
+  "version_donnees": 202612241030,
   "donnees": "donnees.maj",
-  "donnees_sha256": "ff19413665df344252cf935d34d8172e87f7954dc8a9720b79a697d9efe6673a"
+  "donnees_sha256": "59eb7bfa5c60f4e42246303f1f6e2570f95ae1de71b842f836775afa8648e780"
 }
