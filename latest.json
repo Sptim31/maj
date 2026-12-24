@@ -1,14 +1,13 @@
 {
   "chiffre": 1,
-  "nom": "1.72",
+  "nom": "1.73",
   "notes": [
-    "Boutique : quand le cadeau gratuit est un objet \u00e0 poser (\u00ab Banni\u00e8re bouclier \u00bb), le bot le pose sur une place libre au lieu de l'annuler \u00e0 chaque compte (le plateau \u00ab B\u00e2timents non plac\u00e9s \u00bb restait ouvert).",
-    "Boutique : le bot laisse au jeu jusqu'\u00e0 8 secondes pour proposer la pose apr\u00e8s \u00ab Offre sp\u00e9ciale re\u00e7ue \u00bb."
+    "Cabane d'ouvrier : quand la liste vient de confirmer 500 gemmes et que le solde suffit, le bot prend la carte de la boutique du jeu m\u00eame si son prix n'est pas lu, puis la pose (l'\u00e9cran est gard\u00e9 pour apprendre \u00e0 lire ce prix)."
   ],
-  "version_apk": 29968410,
+  "version_apk": 29968421,
   "apk": "CocBot.maj",
-  "apk_sha256": "736ce500bf7b95030ea09374933cb7394e5cde2eba4eafba81b56d8a20c0950d",
-  "version_donnees": 202612241030,
+  "apk_sha256": "0f93864c6bcfc4e0aea54b7fbe2abe93161faadbcc14f76408096736e937ed17",
+  "version_donnees": 202612241042,
   "donnees": "donnees.maj",
-  "donnees_sha256": "59eb7bfa5c60f4e42246303f1f6e2570f95ae1de71b842f836775afa8648e780"
+  "donnees_sha256": "47739a970db6df275db715787c0dd84f63f5517b199dd7c3401bcbda2bb8ed71"
 }
