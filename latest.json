@@ -1,18 +1,15 @@
 {
   "chiffre": 1,
-  "nom": "1.70",
+  "nom": "1.71",
   "notes": [
-    "Les r\u00e9compenses passent en premier (profil, hall des h\u00e9ros, boutique), puis les am\u00e9liorations et le labo, puis l'attaque.",
-    "Profil : le bot attend la fin du chargement avant de chercher la r\u00e9compense.",
-    "Hall des h\u00e9ros : il pose la banni\u00e8re de h\u00e9ros (elle bloquait l'h\u00f4tel de ville) et prend les r\u00e9compenses d'Aventure.",
-    "Cabane d'ouvrier : achet\u00e9e quand elle co\u00fbte 500 gemmes et que la case est coch\u00e9e (elle ne l'\u00e9tait jamais d\u00e8s l'HDV 7).",
-    "Boutique : le bon onglet \u00ab Offres \u00bb est ouvert. Nouvelle case \u00ab Cadeau gratuit de la boutique \u00bb, \u00e0 cocher.",
-    "Labo : les recherches verrouill\u00e9es ne sont plus touch\u00e9es."
+    "Boutique du jeu : quand une ligne pay\u00e9e en gemmes ouvre \u00ab B\u00e2timents et pi\u00e8ges \u00bb avec la fl\u00e8che orange, le bot prend la carte d\u00e9sign\u00e9e (la cabane d'ouvrier seulement \u00e0 500 gemmes, jamais un autre prix en gemmes).",
+    "Hall des h\u00e9ros : si l'h\u00f4tel de ville exige la banni\u00e8re et que le hall n'est pas trouv\u00e9, le journal le dit et l'\u00e9cran est gard\u00e9.",
+    "Cabane : le prix lu est \u00e9crit au journal (\u00ab cabane \u00e0 N gemmes laiss\u00e9e \u00bb)."
   ],
-  "version_apk": 29964161,
+  "version_apk": 29968391,
   "apk": "CocBot.maj",
-  "apk_sha256": "f7b4cd1593c04288fea71ba618baef16225562eb96d18dcf22e7fe183c58e57b",
-  "version_donnees": 202612211141,
+  "apk_sha256": "d70733db7e43aa5b978b9520c611da79a1287279629571572ba703202e331dbe",
+  "version_donnees": 202612241012,
   "donnees": "donnees.maj",
-  "donnees_sha256": "b3ea741ef491d857cb22e53e4e0aa485dede21c3181c32ea48a9e62bf39aadc7"
+  "donnees_sha256": "ff19413665df344252cf935d34d8172e87f7954dc8a9720b79a697d9efe6673a"
 }
