@@ -1,13 +1,19 @@
 {
   "chiffre": 1,
-  "nom": "1.73",
+  "nom": "1.74",
   "notes": [
-    "Cabane d'ouvrier : quand la liste vient de confirmer 500 gemmes et que le solde suffit, le bot prend la carte de la boutique du jeu m\u00eame si son prix n'est pas lu, puis la pose (l'\u00e9cran est gard\u00e9 pour apprendre \u00e0 lire ce prix)."
+    "Beaucoup plus rapide : un programme permanent regarde et touche l'\u00e9cran, et les boutons sont cherch\u00e9s l\u00e0 o\u00f9 ils sont d'habitude.",
+    "Le bot apprend : une \u00e9tape qui ne donne rien est espac\u00e9e, une \u00e9tape trop longue est abandonn\u00e9e, et chaque geste est enregistr\u00e9 avec son effet.",
+    "Boutique ouverte seulement si l'ic\u00f4ne dit \u00ab Gratuit ! \u00bb, marchand reconnu \u00e0 sa bulle.",
+    "Hall des h\u00e9ros : la banni\u00e8re est trouv\u00e9e et pos\u00e9e.",
+    "Am\u00e9liorations : un ouvrier libre est r\u00e9utilis\u00e9 apr\u00e8s l'attaque, un b\u00e2timent qui ne se pose pas n'est plus retent\u00e9 en boucle.",
+    "Attaque : troupes pos\u00e9es plus vite, foudres sur les vraies d\u00e9fenses.",
+    "Nouvelle case \u00ab Pass et d\u00e9fis \u00bb dans T\u00e2ches g\u00e9n\u00e9rales, \u00e0 cocher."
   ],
-  "version_apk": 29968421,
+  "version_apk": 29971524,
   "apk": "CocBot.maj",
-  "apk_sha256": "0f93864c6bcfc4e0aea54b7fbe2abe93161faadbcc14f76408096736e937ed17",
-  "version_donnees": 202612241042,
+  "apk_sha256": "05ca19a05aa1987b01023488408ca9f518f44c6219531b374a99d4df392707e5",
+  "version_donnees": 202612261426,
   "donnees": "donnees.maj",
-  "donnees_sha256": "47739a970db6df275db715787c0dd84f63f5517b199dd7c3401bcbda2bb8ed71"
+  "donnees_sha256": "dcd2024b335ecd4e4db926835cd79ddb05bcd5982396d79435ccf8027dab6fd4"
 }
