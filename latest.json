@@ -1,16 +1,18 @@
 {
   "chiffre": 1,
-  "nom": "1.75",
+  "nom": "1.76",
   "notes": [
-    "Construction : le bot trouve de l'herbe vraiment libre et pose le b\u00e2timent du premier coup, au lieu d'essayer des places occup\u00e9es.",
-    "D\u00e9zoom beaucoup plus rapide.",
-    "Un menu de b\u00e2timent rest\u00e9 ouvert est referm\u00e9 en touchant de l'herbe libre, jamais un b\u00e2timent.",
-    "H\u00f4tel de ville : prix mieux lu, la r\u00e9serve d'or est agrandie d'abord quand elle est trop petite."
+    "Murs : le bot n'y touche plus quand aucun ouvrier n'est libre, et ajoute les remparts par 10 au lieu d'un par un.",
+    "Si m\u00eame un rempart est trop cher, l'ouvrier gard\u00e9 pour les murs construit autre chose.",
+    "Attaque : troupes pos\u00e9es plus vite, carte des dragons reconnue.",
+    "Village des ouvriers : le bateau est mieux reconnu.",
+    "Tr\u00e9sorerie : le bot attend les boutons du ch\u00e2teau de clan.",
+    "Case \u00ab Masquer la bulle \u00bb : la bulle dispara\u00eet vraiment. Pour garder le bouton pause, laissez-la d\u00e9coch\u00e9e."
   ],
-  "version_apk": 29971596,
+  "version_apk": 29971710,
   "apk": "CocBot.maj",
-  "apk_sha256": "a792a1d1f82d6c745ab1bb5bbe2997547b44ea9dc080768e7db7b9289c3fe5c3",
-  "version_donnees": 202612261538,
+  "apk_sha256": "36261ea10bde6953953c2956cf26b86ed0c0d0f10533aa4bab95552ac1ed3eaa",
+  "version_donnees": 202612261732,
   "donnees": "donnees.maj",
-  "donnees_sha256": "e3cf12f10714868e4a3e1fe6d1b21c4a3b0c99dcea1da00785ab9a8ef144101c"
+  "donnees_sha256": "0d94e52ce560a8960bf02b9643c2dafdd49d7de79a4e3dd0caefd0f1315a122d"
 }
