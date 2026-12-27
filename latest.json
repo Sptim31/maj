@@ -1,14 +1,14 @@
 {
   "chiffre": 1,
-  "nom": "1.80",
+  "nom": "1.81",
   "notes": [
-    "Labo : le journal dit \u00ab occup\u00e9 \u00bb au lieu de \u00ab pas de labo \u00bb quand une recherche est en cours",
-    "Attaque : la recherche part directement du menu Combat apr\u00e8s l'arm\u00e9e, sans repasser par le village"
+    "Village des ouvriers : le bateau du retour est reconnu du premier coup apr\u00e8s le tutoriel",
+    "Murs : un prix mal lu ne fait plus d\u00e9penser l'or gard\u00e9 pour les b\u00e2timents"
   ],
-  "version_apk": 29973271,
+  "version_apk": 29973322,
   "apk": "CocBot.maj",
-  "apk_sha256": "5b5e019c4073ca55c02241e1392718c11bdc1814e1a65f2a996fed4959166f6b",
-  "version_donnees": 202612271932,
+  "apk_sha256": "8735055630c9fa8a32a3f97b436def76da9439e92d2fe92a3e96cb82f4cd6482",
+  "version_donnees": 202612272023,
   "donnees": "donnees.maj",
-  "donnees_sha256": "0d1f03224571825abfa927305952e76117c8c4129571538338822d36f51a3395"
+  "donnees_sha256": "59857c534c4b1f809698093684ab8cbdcc23c1f6a7f9f243db38440e1fccb732"
 }
