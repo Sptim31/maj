@@ -1,18 +1,14 @@
 {
   "chiffre": 1,
-  "nom": "1.78",
+  "nom": "1.79",
   "notes": [
-    "Village des ouvriers : le nombre d'ouvriers libres est lu au bon endroit (c'\u00e9tait celui du labo), environ 1 minute gagn\u00e9e par compte",
-    "Village des ouvriers : les b\u00e2timents neufs sont pos\u00e9s",
-    "Village des ouvriers : la recherche du labo se lance",
-    "Tr\u00e9sorerie : le ch\u00e2teau de clan est reconnu quand il est rempli d'or ou en travaux",
-    "Tr\u00e9sorerie : nouvel essai si une fen\u00eatre cachait le village",
-    "Murs : chaque paiement est d\u00e9taill\u00e9 dans le journal"
+    "Coffre de combat : \u00ab Continuer \u00bb est touch\u00e9 quand il ne bouge plus, et retouch\u00e9 s'il est encore l\u00e0 (environ 25 s gagn\u00e9es \u00e0 chaque fois)",
+    "Mise \u00e0 jour : l'application se rouvre toujours seule apr\u00e8s l'installation"
   ],
-  "version_apk": 29973228,
+  "version_apk": 29973250,
   "apk": "CocBot.maj",
-  "apk_sha256": "4367b0e545329c01c0d9a19bf472868663e13580d933ab07182b33aea8ca5081",
-  "version_donnees": 202612271848,
+  "apk_sha256": "62f60a5523491c94711cf80d95f98f9a985002b4a27b450accb87117987d1b51",
+  "version_donnees": 202612271911,
   "donnees": "donnees.maj",
-  "donnees_sha256": "e65ca3a1e091b048fc417d1b4760afe0ca6b450fabb89cde73fa953638b3f4a1"
+  "donnees_sha256": "1b4a614ef3113d2528bf2e233569256c8d1dda5b70aa2521b3b2b8aa8f76bfcb"
 }
