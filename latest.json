@@ -1,14 +1,19 @@
 {
   "chiffre": 1,
-  "nom": "1.81",
+  "nom": "1.82",
   "notes": [
-    "Village des ouvriers : le bateau du retour est reconnu du premier coup apr\u00e8s le tutoriel",
-    "Murs : un prix mal lu ne fait plus d\u00e9penser l'or gard\u00e9 pour les b\u00e2timents"
+    "Attaque : les troupes partent de plusieurs endroits du c\u00f4t\u00e9 choisi, et un c\u00f4t\u00e9 trop \u00e9troit n'est plus tir\u00e9 au hasard",
+    "Foudre : les antia\u00e9riennes des HDV 8 et 9 et le propulseur vu de face sont reconnus (les sorts partaient au centre pour rien)",
+    "Village des ouvriers : les remparts gratuits sont pos\u00e9s d'un seul gliss\u00e9, ce qui d\u00e9bloque la Maison des ouvriers",
+    "Village des ouvriers : toutes les troupes d'une carte sont pos\u00e9es, les cases vides sont pass\u00e9es, un camp vide est compl\u00e9t\u00e9 avant l'attaque",
+    "D\u00e9marrage : une minute gagn\u00e9e quand le jeu s'ouvre au village des ouvriers",
+    "Village des ouvriers : d\u00e9zoom rapide, et rien n'est touch\u00e9 tant que la liste des ouvriers n'est pas ouverte",
+    "Murs : le bouton \u00ab +1 \u00bb est reconnu \u00e0 sa couleur"
   ],
-  "version_apk": 29973322,
+  "version_apk": 29973442,
   "apk": "CocBot.maj",
-  "apk_sha256": "8735055630c9fa8a32a3f97b436def76da9439e92d2fe92a3e96cb82f4cd6482",
-  "version_donnees": 202612272023,
+  "apk_sha256": "4984f384bd68f6b31e9213cd69636a2e72c044529468103a21931b94c2e41066",
+  "version_donnees": 202612272223,
   "donnees": "donnees.maj",
-  "donnees_sha256": "59857c534c4b1f809698093684ab8cbdcc23c1f6a7f9f243db38440e1fccb732"
+  "donnees_sha256": "2ce60e1ee6c0805b7f2e5bf3580cd6c1d0aed5fc5c03b7d8c215f705ee71d0fa"
 }
