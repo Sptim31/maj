@@ -1,18 +1,20 @@
 {
   "chiffre": 1,
-  "nom": "1.76",
+  "nom": "1.77",
   "notes": [
-    "Murs : le bot n'y touche plus quand aucun ouvrier n'est libre, et ajoute les remparts par 10 au lieu d'un par un.",
-    "Si m\u00eame un rempart est trop cher, l'ouvrier gard\u00e9 pour les murs construit autre chose.",
-    "Attaque : troupes pos\u00e9es plus vite, carte des dragons reconnue.",
-    "Village des ouvriers : le bateau est mieux reconnu.",
-    "Tr\u00e9sorerie : le bot attend les boutons du ch\u00e2teau de clan.",
-    "Case \u00ab Masquer la bulle \u00bb : la bulle dispara\u00eet vraiment. Pour garder le bouton pause, laissez-la d\u00e9coch\u00e9e."
+    "Murs : un ouvrier leur reste toujours r\u00e9serv\u00e9, il ne part plus sur les b\u00e2timents",
+    "Murs : prix \u00e0 5 et 6 chiffres enfin lus, remparts choisis en quelques appuis au lieu d'un par un",
+    "Murs : le dernier rempart d'un niveau est am\u00e9lior\u00e9 lui aussi",
+    "Village des ouvriers : les comptes bloqu\u00e9s depuis la 1.76 repartent (tutoriel de la charrette d'\u00e9lixir, fen\u00eatre \u00ab Heureux de vous revoir \u00bb)",
+    "Un geste qui ne change rien trois fois de suite n'est plus refait",
+    "Village des ouvriers cherch\u00e9 seulement \u00e0 partir de l'h\u00f4tel de ville 6",
+    "Attaque : elle n'est plus abandonn\u00e9e apr\u00e8s une erreur, et le jeu pass\u00e9 derri\u00e8re une autre appli est remis devant tout de suite",
+    "Murs : ils ne prennent plus tout l'or, ce qui est sous le pourcentage choisi reste aux b\u00e2timents"
   ],
-  "version_apk": 29971710,
+  "version_apk": 29973190,
   "apk": "CocBot.maj",
-  "apk_sha256": "36261ea10bde6953953c2956cf26b86ed0c0d0f10533aa4bab95552ac1ed3eaa",
-  "version_donnees": 202612261732,
+  "apk_sha256": "a082193a34dc58db66b334308326bd8da540dd58912c596514218fbe4a57f5cf",
+  "version_donnees": 202612271811,
   "donnees": "donnees.maj",
-  "donnees_sha256": "0d94e52ce560a8960bf02b9643c2dafdd49d7de79a4e3dd0caefd0f1315a122d"
+  "donnees_sha256": "284191164b4c70dd8564b8c4396f583382946b2d4d47f9fa7db2d918ad9b03a2"
 }
