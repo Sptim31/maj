@@ -1,14 +1,14 @@
 {
   "chiffre": 1,
-  "nom": "1.79",
+  "nom": "1.80",
   "notes": [
-    "Coffre de combat : \u00ab Continuer \u00bb est touch\u00e9 quand il ne bouge plus, et retouch\u00e9 s'il est encore l\u00e0 (environ 25 s gagn\u00e9es \u00e0 chaque fois)",
-    "Mise \u00e0 jour : l'application se rouvre toujours seule apr\u00e8s l'installation"
+    "Labo : le journal dit \u00ab occup\u00e9 \u00bb au lieu de \u00ab pas de labo \u00bb quand une recherche est en cours",
+    "Attaque : la recherche part directement du menu Combat apr\u00e8s l'arm\u00e9e, sans repasser par le village"
   ],
-  "version_apk": 29973250,
+  "version_apk": 29973271,
   "apk": "CocBot.maj",
-  "apk_sha256": "62f60a5523491c94711cf80d95f98f9a985002b4a27b450accb87117987d1b51",
-  "version_donnees": 202612271911,
+  "apk_sha256": "5b5e019c4073ca55c02241e1392718c11bdc1814e1a65f2a996fed4959166f6b",
+  "version_donnees": 202612271932,
   "donnees": "donnees.maj",
-  "donnees_sha256": "1b4a614ef3113d2528bf2e233569256c8d1dda5b70aa2521b3b2b8aa8f76bfcb"
+  "donnees_sha256": "0d1f03224571825abfa927305952e76117c8c4129571538338822d36f51a3395"
 }
