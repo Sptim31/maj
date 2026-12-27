@@ -1,20 +1,18 @@
 {
   "chiffre": 1,
-  "nom": "1.77",
+  "nom": "1.78",
   "notes": [
-    "Murs : un ouvrier leur reste toujours r\u00e9serv\u00e9, il ne part plus sur les b\u00e2timents",
-    "Murs : prix \u00e0 5 et 6 chiffres enfin lus, remparts choisis en quelques appuis au lieu d'un par un",
-    "Murs : le dernier rempart d'un niveau est am\u00e9lior\u00e9 lui aussi",
-    "Village des ouvriers : les comptes bloqu\u00e9s depuis la 1.76 repartent (tutoriel de la charrette d'\u00e9lixir, fen\u00eatre \u00ab Heureux de vous revoir \u00bb)",
-    "Un geste qui ne change rien trois fois de suite n'est plus refait",
-    "Village des ouvriers cherch\u00e9 seulement \u00e0 partir de l'h\u00f4tel de ville 6",
-    "Attaque : elle n'est plus abandonn\u00e9e apr\u00e8s une erreur, et le jeu pass\u00e9 derri\u00e8re une autre appli est remis devant tout de suite",
-    "Murs : ils ne prennent plus tout l'or, ce qui est sous le pourcentage choisi reste aux b\u00e2timents"
+    "Village des ouvriers : le nombre d'ouvriers libres est lu au bon endroit (c'\u00e9tait celui du labo), environ 1 minute gagn\u00e9e par compte",
+    "Village des ouvriers : les b\u00e2timents neufs sont pos\u00e9s",
+    "Village des ouvriers : la recherche du labo se lance",
+    "Tr\u00e9sorerie : le ch\u00e2teau de clan est reconnu quand il est rempli d'or ou en travaux",
+    "Tr\u00e9sorerie : nouvel essai si une fen\u00eatre cachait le village",
+    "Murs : chaque paiement est d\u00e9taill\u00e9 dans le journal"
   ],
-  "version_apk": 29973190,
+  "version_apk": 29973228,
   "apk": "CocBot.maj",
-  "apk_sha256": "a082193a34dc58db66b334308326bd8da540dd58912c596514218fbe4a57f5cf",
-  "version_donnees": 202612271811,
+  "apk_sha256": "4367b0e545329c01c0d9a19bf472868663e13580d933ab07182b33aea8ca5081",
+  "version_donnees": 202612271848,
   "donnees": "donnees.maj",
-  "donnees_sha256": "284191164b4c70dd8564b8c4396f583382946b2d4d47f9fa7db2d918ad9b03a2"
+  "donnees_sha256": "e65ca3a1e091b048fc417d1b4760afe0ca6b450fabb89cde73fa953638b3f4a1"
 }
