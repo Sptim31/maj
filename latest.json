@@ -1,19 +1,14 @@
 {
   "chiffre": 1,
-  "nom": "1.82",
+  "nom": "1.83",
   "notes": [
-    "Attaque : les troupes partent de plusieurs endroits du c\u00f4t\u00e9 choisi, et un c\u00f4t\u00e9 trop \u00e9troit n'est plus tir\u00e9 au hasard",
-    "Foudre : les antia\u00e9riennes des HDV 8 et 9 et le propulseur vu de face sont reconnus (les sorts partaient au centre pour rien)",
-    "Village des ouvriers : les remparts gratuits sont pos\u00e9s d'un seul gliss\u00e9, ce qui d\u00e9bloque la Maison des ouvriers",
-    "Village des ouvriers : toutes les troupes d'une carte sont pos\u00e9es, les cases vides sont pass\u00e9es, un camp vide est compl\u00e9t\u00e9 avant l'attaque",
-    "D\u00e9marrage : une minute gagn\u00e9e quand le jeu s'ouvre au village des ouvriers",
-    "Village des ouvriers : d\u00e9zoom rapide, et rien n'est touch\u00e9 tant que la liste des ouvriers n'est pas ouverte",
-    "Murs : le bouton \u00ab +1 \u00bb est reconnu \u00e0 sa couleur"
+    "Tutoriel de la capitale de clan (le grand ouvrier et son dirigeable) : le bot le suit jusqu'au bout. Il bloquait les comptes qui sont dans un clan.",
+    "L'or de capitale n'est pas d\u00e9pens\u00e9, aucune gemme n'est touch\u00e9e."
   ],
-  "version_apk": 29973442,
+  "version_apk": 29974490,
   "apk": "CocBot.maj",
-  "apk_sha256": "4984f384bd68f6b31e9213cd69636a2e72c044529468103a21931b94c2e41066",
-  "version_donnees": 202612272223,
+  "apk_sha256": "e7f34cc669dbd3622b96f399d3c85d3b4f11e947d2b04198b61eedee7f20837e",
+  "version_donnees": 202612281551,
   "donnees": "donnees.maj",
-  "donnees_sha256": "2ce60e1ee6c0805b7f2e5bf3580cd6c1d0aed5fc5c03b7d8c215f705ee71d0fa"
+  "donnees_sha256": "dc94217d0105164631fa41ffaa7eee3db6f49eea375f2f8984ac9bf7f68779c4"
 }
