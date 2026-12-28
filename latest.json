@@ -1,19 +1,16 @@
 {
   "chiffre": 1,
-  "nom": "1.85",
+  "nom": "1.86",
   "notes": [
-    "Murs : prix bien lu m\u00eame avec de la neige derri\u00e8re le bouton, compte exact avant de payer.",
-    "Murs : les 10 derniers remparts d'un niveau sont pay\u00e9s ensemble, plus un par un.",
-    "Murs : l'\u00e9lixir sert quand l'or manque, pour les remparts qui l'acceptent.",
-    "Murs : une fen\u00eatre devant la liste (bonus d'\u00e9toiles) ne fait plus sauter les remparts.",
-    "Murs : plus aucun appui sur l'herbe \u00e0 la place de \u00ab +1 \u00bb ou \u00ab \u22121 \u00bb.",
-    "Ouvriers : si le compteur est illisible, la liste est lue \u00e0 la place.",
-    "Chargement : plus d'attente inutile quand une bulle ou \u00ab Heureux de vous revoir \u00bb est d\u00e9j\u00e0 l\u00e0."
+    "Menus : plus rien n'est coup\u00e9 \u00e0 droite, quel que soit le r\u00e9glage d'\u00e9cran du t\u00e9l\u00e9phone.",
+    "B\u00e2timents : les 12 lignes d'images tiennent sur un seul \u00e9cran, avec les cases bleues.",
+    "B\u00e2timents : l'h\u00f4tel de ville accepte un niveau maximum au-dessus de 18.",
+    "\u00c9cran principal : les cases ne sont plus rogn\u00e9es en haut et en bas."
   ],
-  "version_apk": 29974829,
+  "version_apk": 29974869,
   "apk": "CocBot.maj",
-  "apk_sha256": "203a9befacbea16c96a8e674825cf69173752d096c26706bc5dbed4aea25f33d",
-  "version_donnees": 202612282131,
+  "apk_sha256": "450d31a526e4ca716bd819752d631c498b7ad59e4adcb3c225a372183487f666",
+  "version_donnees": 202612282210,
   "donnees": "donnees.maj",
-  "donnees_sha256": "46b63f1691e32059ec08ab6f65763de72b4dfa739ad16035b3fab9c877e626a9"
+  "donnees_sha256": "6d20c6c49e1dc5aeed93ec8e0a1b2e1f0e4768c416cd36cc0b4bf5a022f15d97"
 }
