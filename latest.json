@@ -1,14 +1,16 @@
 {
   "chiffre": 1,
-  "nom": "1.83",
+  "nom": "1.84",
   "notes": [
-    "Tutoriel de la capitale de clan (le grand ouvrier et son dirigeable) : le bot le suit jusqu'au bout. Il bloquait les comptes qui sont dans un clan.",
-    "L'or de capitale n'est pas d\u00e9pens\u00e9, aucune gemme n'est touch\u00e9e."
+    "Tutoriel de la capitale de clan : le bot le termine seul jusqu'au retour au village (il s'arr\u00eatait sur les bulles au texte long)",
+    "E-mail : adresses durables sur votre propre domaine (Forward Email), \u00e0 r\u00e9gler dans le menu \u00ab E-mail \u00bb",
+    "E-mail : la liste des adresses et mots de passe ne peut plus \u00eatre vid\u00e9e par un arr\u00eat du bot",
+    "E-mail : un compte li\u00e9 est toujours enregistr\u00e9, et deux codes perdus de suite arr\u00eatent la s\u00e9rie"
   ],
-  "version_apk": 29974490,
+  "version_apk": 29974521,
   "apk": "CocBot.maj",
-  "apk_sha256": "e7f34cc669dbd3622b96f399d3c85d3b4f11e947d2b04198b61eedee7f20837e",
-  "version_donnees": 202612281551,
+  "apk_sha256": "071c23ad65ccd08accdd3dd2c9e3c4474c25d737f53f37fe7191903ff4b97444",
+  "version_donnees": 202612281622,
   "donnees": "donnees.maj",
-  "donnees_sha256": "dc94217d0105164631fa41ffaa7eee3db6f49eea375f2f8984ac9bf7f68779c4"
+  "donnees_sha256": "380f1c315bf00731ac59df90f78e7091c6292fc7ec6fbf5d29f42ee9620efe24"
 }
