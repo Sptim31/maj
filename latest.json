@@ -1,16 +1,15 @@
 {
   "chiffre": 1,
-  "nom": "1.86",
+  "nom": "1.87",
   "notes": [
-    "Menus : plus rien n'est coup\u00e9 \u00e0 droite, quel que soit le r\u00e9glage d'\u00e9cran du t\u00e9l\u00e9phone.",
-    "B\u00e2timents : les 12 lignes d'images tiennent sur un seul \u00e9cran, avec les cases bleues.",
-    "B\u00e2timents : l'h\u00f4tel de ville accepte un niveau maximum au-dessus de 18.",
-    "\u00c9cran principal : les cases ne sont plus rogn\u00e9es en haut et en bas."
+    "Am\u00e9liorations : quand l'h\u00f4tel de ville attend son or, la liste des ouvriers n'est plus lue deux fois quand rien d'autre ne peut partir (environ 20 secondes gagn\u00e9es \u00e0 chaque fois).",
+    "Am\u00e9liorations : apr\u00e8s la recherche des b\u00e2timents neufs, la liste n'est plus referm\u00e9e puis rouverte pour rien.",
+    "Am\u00e9liorations : un nombre mal lu \u00e0 l'\u00e9cran n'arr\u00eate plus l'\u00e9tape des am\u00e9liorations."
   ],
-  "version_apk": 29974869,
+  "version_apk": 29975996,
   "apk": "CocBot.maj",
-  "apk_sha256": "450d31a526e4ca716bd819752d631c498b7ad59e4adcb3c225a372183487f666",
-  "version_donnees": 202612282210,
+  "apk_sha256": "93d897e6337ce9c2c2ab354f57665b327a588213e30a5cc09c45b6a7859e301b",
+  "version_donnees": 202612291657,
   "donnees": "donnees.maj",
-  "donnees_sha256": "6d20c6c49e1dc5aeed93ec8e0a1b2e1f0e4768c416cd36cc0b4bf5a022f15d97"
+  "donnees_sha256": "e36b6b612228a6f73487826cede7f3b7114b80bbc364dc9b55398e698e5595af"
 }
