@@ -1,15 +1,13 @@
 {
   "chiffre": 1,
-  "nom": "1.87",
+  "nom": "1.88",
   "notes": [
-    "Am\u00e9liorations : quand l'h\u00f4tel de ville attend son or, la liste des ouvriers n'est plus lue deux fois quand rien d'autre ne peut partir (environ 20 secondes gagn\u00e9es \u00e0 chaque fois).",
-    "Am\u00e9liorations : apr\u00e8s la recherche des b\u00e2timents neufs, la liste n'est plus referm\u00e9e puis rouverte pour rien.",
-    "Am\u00e9liorations : un nombre mal lu \u00e0 l'\u00e9cran n'arr\u00eate plus l'\u00e9tape des am\u00e9liorations."
+    "Village des ouvriers : le bateau encore cass\u00e9 (h\u00f4tel de ville 6) est maintenant reconnu et r\u00e9par\u00e9, c'est gratuit."
   ],
-  "version_apk": 29975996,
+  "version_apk": 29976217,
   "apk": "CocBot.maj",
-  "apk_sha256": "93d897e6337ce9c2c2ab354f57665b327a588213e30a5cc09c45b6a7859e301b",
-  "version_donnees": 202612291657,
+  "apk_sha256": "44f8301f6f78ba1f2c5394fbb8c0febd0726797cbd51c97f597e56397ac08db1",
+  "version_donnees": 202612292038,
   "donnees": "donnees.maj",
-  "donnees_sha256": "e36b6b612228a6f73487826cede7f3b7114b80bbc364dc9b55398e698e5595af"
+  "donnees_sha256": "6b5eadcda318d5e28cc96732eb6ff5b161e578c64aee21e0277fe9c25033ea0d"
 }
