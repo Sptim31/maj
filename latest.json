@@ -1,13 +1,23 @@
 {
   "chiffre": 1,
-  "nom": "1.88",
+  "nom": "1.89",
   "notes": [
-    "Village des ouvriers : le bateau encore cass\u00e9 (h\u00f4tel de ville 6) est maintenant reconnu et r\u00e9par\u00e9, c'est gratuit."
+    "Am\u00e9liorations : les nouveaux b\u00e2timents d'abord, puis l'h\u00f4tel de ville et les autres b\u00e2timents, et les remparts en dernier, toujours avec un ouvrier gard\u00e9 pour eux.",
+    "H\u00f4tel de ville : quand il attend son or, les remparts ne prennent plus que l'\u00e9lixir.",
+    "Remparts neufs : de nouveau reconnus dans la liste et pos\u00e9s en rang\u00e9e.",
+    "Village des ouvriers : le tutoriel du bateau ne reste plus bloqu\u00e9 sur la bulle de la villageoise.",
+    "Ouvriers : le compteur est lu m\u00eame quand des troupes passent derri\u00e8re.",
+    "Bateau : si l'appui sur \u00ab R\u00e9parer \u00bb se perd, le bot recommence.",
+    "R\u00e9serves : agrandies d'abord quand un nouveau b\u00e2timent co\u00fbte plus que ce qu'elles contiennent.",
+    "Attaques : plus saut\u00e9es \u00e0 tort quand une r\u00e9serve vient d'\u00eatre agrandie.",
+    "B\u00e2timents : Hall des h\u00e9ros, Propulseur d'air, D\u00e9fense anti-a\u00e9rienne, Caserne noire et Usine de sorts noirs sont maintenant reconnus et suivent leur case.",
+    "Butin adverse : bien lu m\u00eame devant de la neige et au-dessus d'un million.",
+    "Attaque : le ch\u00e2teau de clan n'est plus pris pour un h\u00e9ros."
   ],
-  "version_apk": 29976217,
+  "version_apk": 29978761,
   "apk": "CocBot.maj",
-  "apk_sha256": "44f8301f6f78ba1f2c5394fbb8c0febd0726797cbd51c97f597e56397ac08db1",
-  "version_donnees": 202612292038,
+  "apk_sha256": "132fffc12b087e868a2a1aa3fc65a5e93057cdcc536bc3c961fc806211ee5fef",
+  "version_donnees": 202612311502,
   "donnees": "donnees.maj",
-  "donnees_sha256": "6b5eadcda318d5e28cc96732eb6ff5b161e578c64aee21e0277fe9c25033ea0d"
+  "donnees_sha256": "aa061ec81a78a1a28ca1a86ab494e44894cfe7f11c5d4280317f8e238d4d9c8f"
 }
