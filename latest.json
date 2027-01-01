@@ -1,23 +1,18 @@
 {
   "chiffre": 1,
-  "nom": "1.89",
+  "nom": "1.90",
   "notes": [
-    "Am\u00e9liorations : les nouveaux b\u00e2timents d'abord, puis l'h\u00f4tel de ville et les autres b\u00e2timents, et les remparts en dernier, toujours avec un ouvrier gard\u00e9 pour eux.",
-    "H\u00f4tel de ville : quand il attend son or, les remparts ne prennent plus que l'\u00e9lixir.",
-    "Remparts neufs : de nouveau reconnus dans la liste et pos\u00e9s en rang\u00e9e.",
-    "Village des ouvriers : le tutoriel du bateau ne reste plus bloqu\u00e9 sur la bulle de la villageoise.",
-    "Ouvriers : le compteur est lu m\u00eame quand des troupes passent derri\u00e8re.",
-    "Bateau : si l'appui sur \u00ab R\u00e9parer \u00bb se perd, le bot recommence.",
-    "R\u00e9serves : agrandies d'abord quand un nouveau b\u00e2timent co\u00fbte plus que ce qu'elles contiennent.",
-    "Attaques : plus saut\u00e9es \u00e0 tort quand une r\u00e9serve vient d'\u00eatre agrandie.",
-    "B\u00e2timents : Hall des h\u00e9ros, Propulseur d'air, D\u00e9fense anti-a\u00e9rienne, Caserne noire et Usine de sorts noirs sont maintenant reconnus et suivent leur case.",
-    "Butin adverse : bien lu m\u00eame devant de la neige et au-dessus d'un million.",
-    "Attaque : le ch\u00e2teau de clan n'est plus pris pour un h\u00e9ros."
+    "\u00c9v\u00e9nement Clash of Cartes : le bot ouvre le pack de d\u00e9part tout seul (tous les comptes s'arr\u00eataient dessus).",
+    "Bouton \u00ab Combattre \u00bb : reconnu m\u00eame quand le jeu change son dessin.",
+    "Tirelire de fin de saison : cass\u00e9e et r\u00e9compenses prises \u00e0 la connexion.",
+    "Comptes HDV 6 : le tutoriel du village des ouvriers va jusqu'au bout (le ma\u00eetre ouvrier attendait le laboratoire).",
+    "Bateau du village des ouvriers : r\u00e9par\u00e9 d\u00e8s que l'h\u00f4tel de ville 6 est termin\u00e9 (plus d'essais rat\u00e9s suivis de 6 h d'attente).",
+    "Fen\u00eatre \u00ab Bonus \u00e9toiles \u00bb : ferm\u00e9e avant de chercher le bateau, m\u00eame quand il d\u00e9passe derri\u00e8re elle."
   ],
-  "version_apk": 29978761,
+  "version_apk": 29980294,
   "apk": "CocBot.maj",
-  "apk_sha256": "132fffc12b087e868a2a1aa3fc65a5e93057cdcc536bc3c961fc806211ee5fef",
-  "version_donnees": 202612311502,
+  "apk_sha256": "6ec55a2b83324cb3965560d8f65ca181c80e906b7d025e6619e0012f65a0779e",
+  "version_donnees": 202701011635,
   "donnees": "donnees.maj",
-  "donnees_sha256": "aa061ec81a78a1a28ca1a86ab494e44894cfe7f11c5d4280317f8e238d4d9c8f"
+  "donnees_sha256": "2097ea8cec8405dafc2d33e5d8f22e29a80ecdc7d24601f298585266b579fd39"
 }
